@@ -1,0 +1,401 @@
+layout,doppler,scheme,cn,frames,frames_ok,FER,heads,heads_ok
+L12,0.0,one antenna each,3,7200,6783,0.0579,600,104
+L12,0.0,one antenna each,6,7200,7198,0.0003,600,596
+L12,0.0,one antenna each,9,7200,7200,0.0,600,600
+L12,0.0,one antenna each,12,7200,7200,0.0,600,600
+L12,0.0,one antenna each,15,7200,7200,0.0,600,600
+L12,0.0,one antenna each,18,7200,7200,0.0,600,600
+L12,0.0,one antenna each,21,7200,7200,0.0,600,600
+L12,0.0,one antenna each,24,7200,7200,0.0,600,600
+L12,0.0,one antenna each,27,7200,7200,0.0,600,600
+L12,0.0,one antenna each,30,7200,7200,0.0,600,600
+L12,0.0,two receive branches,3,7200,7196,0.0006,600,584
+L12,0.0,two receive branches,6,7200,7200,0.0,600,599
+L12,0.0,two receive branches,9,7200,7200,0.0,600,600
+L12,0.0,two receive branches,12,7200,7200,0.0,600,600
+L12,0.0,two receive branches,15,7200,7200,0.0,600,600
+L12,0.0,two receive branches,18,7200,7200,0.0,600,600
+L12,0.0,two receive branches,21,7200,7200,0.0,600,600
+L12,0.0,two receive branches,24,7200,7200,0.0,600,600
+L12,0.0,two receive branches,27,7200,7200,0.0,600,600
+L12,0.0,two receive branches,30,7200,7200,0.0,600,600
+L12,2.0,one antenna each,3,7200,2924,0.5939,600,152
+L12,2.0,one antenna each,6,7200,4846,0.3269,600,293
+L12,2.0,one antenna each,9,7200,6075,0.1562,600,390
+L12,2.0,one antenna each,12,7200,6808,0.0544,600,511
+L12,2.0,one antenna each,15,7200,7054,0.0203,600,523
+L12,2.0,one antenna each,18,7200,7120,0.0111,600,559
+L12,2.0,one antenna each,21,7200,7190,0.0014,600,587
+L12,2.0,one antenna each,24,7200,7198,0.0003,600,589
+L12,2.0,one antenna each,27,7200,7197,0.0004,600,596
+L12,2.0,one antenna each,30,7200,7200,0.0,600,599
+L12,2.0,two receive branches,3,7200,6006,0.1658,600,361
+L12,2.0,two receive branches,6,7200,6916,0.0394,600,520
+L12,2.0,two receive branches,9,7200,7157,0.006,600,577
+L12,2.0,two receive branches,12,7200,7193,0.001,600,593
+L12,2.0,two receive branches,15,7200,7200,0.0,600,600
+L12,2.0,two receive branches,18,7200,7200,0.0,600,598
+L12,2.0,two receive branches,21,7200,7200,0.0,600,600
+L12,2.0,two receive branches,24,7200,7200,0.0,600,600
+L12,2.0,two receive branches,27,7200,7200,0.0,600,600
+L12,2.0,two receive branches,30,7200,7200,0.0,600,600
+L12,20.0,one antenna each,3,7200,1562,0.7831,600,9
+L12,20.0,one antenna each,6,7200,5318,0.2614,600,100
+L12,20.0,one antenna each,9,7200,6771,0.0596,600,229
+L12,20.0,one antenna each,12,7200,7078,0.0169,600,385
+L12,20.0,one antenna each,15,7200,7169,0.0043,600,493
+L12,20.0,one antenna each,18,7200,7189,0.0015,600,545
+L12,20.0,one antenna each,21,7200,7198,0.0003,600,579
+L12,20.0,one antenna each,24,7200,7193,0.001,600,587
+L12,20.0,one antenna each,27,7200,7200,0.0,600,596
+L12,20.0,one antenna each,30,7200,7200,0.0,600,599
+L12,20.0,two receive branches,3,7200,6609,0.0821,600,217
+L12,20.0,two receive branches,6,7200,7138,0.0086,600,448
+L12,20.0,two receive branches,9,7200,7180,0.0028,600,558
+L12,20.0,two receive branches,12,7200,7198,0.0003,600,589
+L12,20.0,two receive branches,15,7200,7200,0.0,600,599
+L12,20.0,two receive branches,18,7200,7200,0.0,600,600
+L12,20.0,two receive branches,21,7200,7200,0.0,600,600
+L12,20.0,two receive branches,24,7200,7200,0.0,600,600
+L12,20.0,two receive branches,27,7200,7200,0.0,600,600
+L12,20.0,two receive branches,30,7200,7200,0.0,600,600
+L12,40.0,one antenna each,3,7200,1156,0.8394,600,8
+L12,40.0,one antenna each,6,7200,4975,0.309,600,56
+L12,40.0,one antenna each,9,7200,6847,0.049,600,233
+L12,40.0,one antenna each,12,7200,7105,0.0132,600,398
+L12,40.0,one antenna each,15,7200,7191,0.0012,600,530
+L12,40.0,one antenna each,18,7200,7191,0.0012,600,574
+L12,40.0,one antenna each,21,7200,7200,0.0,600,583
+L12,40.0,one antenna each,24,7200,7198,0.0003,600,595
+L12,40.0,one antenna each,27,7200,7200,0.0,600,594
+L12,40.0,one antenna each,30,7200,7200,0.0,600,600
+L12,40.0,two receive branches,3,7200,6727,0.0657,600,178
+L12,40.0,two receive branches,6,7200,7127,0.0101,600,430
+L12,40.0,two receive branches,9,7200,7200,0.0,600,578
+L12,40.0,two receive branches,12,7200,7189,0.0015,600,587
+L12,40.0,two receive branches,15,7200,7200,0.0,600,596
+L12,40.0,two receive branches,18,7200,7200,0.0,600,600
+L12,40.0,two receive branches,21,7200,7200,0.0,600,600
+L12,40.0,two receive branches,24,7200,7200,0.0,600,600
+L12,40.0,two receive branches,27,7200,7200,0.0,600,600
+L12,40.0,two receive branches,30,7200,7200,0.0,600,600
+O12,0.0,one antenna each,3,7200,1,0.9999,600,109
+O12,0.0,one antenna each,6,7200,2918,0.5947,600,587
+O12,0.0,one antenna each,9,7200,7123,0.0107,600,600
+O12,0.0,one antenna each,12,7200,7200,0.0,600,600
+O12,0.0,one antenna each,15,7200,7200,0.0,600,600
+O12,0.0,one antenna each,18,7200,7200,0.0,600,600
+O12,0.0,one antenna each,21,7200,7200,0.0,600,600
+O12,0.0,one antenna each,24,7200,7200,0.0,600,600
+O12,0.0,one antenna each,27,7200,7200,0.0,600,600
+O12,0.0,one antenna each,30,7200,7200,0.0,600,600
+O12,0.0,two receive branches,3,7200,2753,0.6176,600,585
+O12,0.0,two receive branches,6,7200,7115,0.0118,600,599
+O12,0.0,two receive branches,9,7200,7200,0.0,600,600
+O12,0.0,two receive branches,12,7200,7200,0.0,600,600
+O12,0.0,two receive branches,15,7200,7200,0.0,600,600
+O12,0.0,two receive branches,18,7200,7200,0.0,600,600
+O12,0.0,two receive branches,21,7200,7200,0.0,600,600
+O12,0.0,two receive branches,24,7200,7200,0.0,600,600
+O12,0.0,two receive branches,27,7200,7200,0.0,600,600
+O12,0.0,two receive branches,30,7200,7200,0.0,600,600
+O12,2.0,one antenna each,3,7200,898,0.8753,600,175
+O12,2.0,one antenna each,6,7200,2308,0.6794,600,308
+O12,2.0,one antenna each,9,7200,3969,0.4487,600,385
+O12,2.0,one antenna each,12,7200,5320,0.2611,600,489
+O12,2.0,one antenna each,15,7200,6174,0.1425,600,551
+O12,2.0,one antenna each,18,7200,6551,0.0901,600,559
+O12,2.0,one antenna each,21,7200,6765,0.0604,600,564
+O12,2.0,one antenna each,24,7200,6973,0.0315,600,590
+O12,2.0,one antenna each,27,7200,7037,0.0226,600,587
+O12,2.0,one antenna each,30,7200,7117,0.0115,600,594
+O12,2.0,two receive branches,3,7200,2384,0.6689,600,369
+O12,2.0,two receive branches,6,7200,4886,0.3214,600,521
+O12,2.0,two receive branches,9,7200,6207,0.1379,600,566
+O12,2.0,two receive branches,12,7200,6841,0.0499,600,589
+O12,2.0,two receive branches,15,7200,7120,0.0111,600,599
+O12,2.0,two receive branches,18,7200,7163,0.0051,600,596
+O12,2.0,two receive branches,21,7200,7190,0.0014,600,600
+O12,2.0,two receive branches,24,7200,7198,0.0003,600,600
+O12,2.0,two receive branches,27,7200,7196,0.0006,600,600
+O12,2.0,two receive branches,30,7200,7200,0.0,600,600
+O12,20.0,one antenna each,3,7200,26,0.9964,600,14
+O12,20.0,one antenna each,6,7200,407,0.9435,600,98
+O12,20.0,one antenna each,9,7200,1392,0.8067,600,268
+O12,20.0,one antenna each,12,7200,2824,0.6078,600,394
+O12,20.0,one antenna each,15,7200,4169,0.421,600,506
+O12,20.0,one antenna each,18,7200,5181,0.2804,600,556
+O12,20.0,one antenna each,21,7200,5922,0.1775,600,573
+O12,20.0,one antenna each,24,7200,6473,0.101,600,594
+O12,20.0,one antenna each,27,7200,6747,0.0629,600,599
+O12,20.0,one antenna each,30,7200,6948,0.035,600,600
+O12,20.0,two receive branches,3,7200,728,0.8989,600,228
+O12,20.0,two receive branches,6,7200,3016,0.5811,600,443
+O12,20.0,two receive branches,9,7200,5279,0.2668,600,556
+O12,20.0,two receive branches,12,7200,6423,0.1079,600,599
+O12,20.0,two receive branches,15,7200,6945,0.0354,600,597
+O12,20.0,two receive branches,18,7200,7109,0.0126,600,599
+O12,20.0,two receive branches,21,7200,7163,0.0051,600,599
+O12,20.0,two receive branches,24,7200,7184,0.0022,600,600
+O12,20.0,two receive branches,27,7200,7194,0.0008,600,600
+O12,20.0,two receive branches,30,7200,7197,0.0004,600,600
+O12,40.0,one antenna each,3,7200,1,0.9999,600,3
+O12,40.0,one antenna each,6,7200,54,0.9925,600,66
+O12,40.0,one antenna each,9,7200,532,0.9261,600,220
+O12,40.0,one antenna each,12,7200,1674,0.7675,600,418
+O12,40.0,one antenna each,15,7200,3102,0.5692,600,507
+O12,40.0,one antenna each,18,7200,4497,0.3754,600,557
+O12,40.0,one antenna each,21,7200,5536,0.2311,600,591
+O12,40.0,one antenna each,24,7200,6226,0.1353,600,590
+O12,40.0,one antenna each,27,7200,6700,0.0694,600,595
+O12,40.0,one antenna each,30,7200,6919,0.039,600,600
+O12,40.0,two receive branches,3,7200,206,0.9714,600,173
+O12,40.0,two receive branches,6,7200,1836,0.745,600,436
+O12,40.0,two receive branches,9,7200,4385,0.391,600,562
+O12,40.0,two receive branches,12,7200,5997,0.1671,600,593
+O12,40.0,two receive branches,15,7200,6699,0.0696,600,597
+O12,40.0,two receive branches,18,7200,6983,0.0301,600,600
+O12,40.0,two receive branches,21,7200,7105,0.0132,600,600
+O12,40.0,two receive branches,24,7200,7135,0.009,600,600
+O12,40.0,two receive branches,27,7200,7171,0.004,600,600
+O12,40.0,two receive branches,30,7200,7179,0.0029,600,600
+P12,0.0,one antenna each,3,7200,0,1.0,600,115
+P12,0.0,one antenna each,6,7200,3380,0.5306,600,591
+P12,0.0,one antenna each,9,7200,7189,0.0015,600,600
+P12,0.0,one antenna each,12,7200,7200,0.0,600,600
+P12,0.0,one antenna each,15,7200,7200,0.0,600,600
+P12,0.0,one antenna each,18,7200,7200,0.0,600,600
+P12,0.0,one antenna each,21,7200,7200,0.0,600,600
+P12,0.0,one antenna each,24,7200,7200,0.0,600,600
+P12,0.0,one antenna each,27,7200,7200,0.0,600,600
+P12,0.0,one antenna each,30,7200,7200,0.0,600,600
+P12,0.0,two receive branches,3,7200,3218,0.5531,600,582
+P12,0.0,two receive branches,6,7200,7190,0.0014,600,600
+P12,0.0,two receive branches,9,7200,7200,0.0,600,600
+P12,0.0,two receive branches,12,7200,7200,0.0,600,600
+P12,0.0,two receive branches,15,7200,7200,0.0,600,600
+P12,0.0,two receive branches,18,7200,7200,0.0,600,600
+P12,0.0,two receive branches,21,7200,7200,0.0,600,600
+P12,0.0,two receive branches,24,7200,7200,0.0,600,600
+P12,0.0,two receive branches,27,7200,7200,0.0,600,600
+P12,0.0,two receive branches,30,7200,7200,0.0,600,600
+P12,2.0,one antenna each,3,7200,857,0.881,600,177
+P12,2.0,one antenna each,6,7200,2479,0.6557,600,284
+P12,2.0,one antenna each,9,7200,4186,0.4186,600,419
+P12,2.0,one antenna each,12,7200,5289,0.2654,600,498
+P12,2.0,one antenna each,15,7200,6196,0.1394,600,521
+P12,2.0,one antenna each,18,7200,6625,0.0799,600,560
+P12,2.0,one antenna each,21,7200,6881,0.0443,600,586
+P12,2.0,one antenna each,24,7200,7005,0.0271,600,584
+P12,2.0,one antenna each,27,7200,7099,0.014,600,597
+P12,2.0,one antenna each,30,7200,7140,0.0083,600,598
+P12,2.0,two receive branches,3,7200,2656,0.6311,600,372
+P12,2.0,two receive branches,6,7200,4992,0.3067,600,491
+P12,2.0,two receive branches,9,7200,6375,0.1146,600,559
+P12,2.0,two receive branches,12,7200,6944,0.0356,600,594
+P12,2.0,two receive branches,15,7200,7131,0.0096,600,596
+P12,2.0,two receive branches,18,7200,7178,0.0031,600,598
+P12,2.0,two receive branches,21,7200,7189,0.0015,600,600
+P12,2.0,two receive branches,24,7200,7199,0.0001,600,600
+P12,2.0,two receive branches,27,7200,7200,0.0,600,600
+P12,2.0,two receive branches,30,7200,7199,0.0001,600,600
+P12,20.0,one antenna each,3,7200,35,0.9951,600,16
+P12,20.0,one antenna each,6,7200,428,0.9406,600,102
+P12,20.0,one antenna each,9,7200,1829,0.746,600,268
+P12,20.0,one antenna each,12,7200,3455,0.5201,600,394
+P12,20.0,one antenna each,15,7200,4875,0.3229,600,505
+P12,20.0,one antenna each,18,7200,5927,0.1768,600,564
+P12,20.0,one antenna each,21,7200,6562,0.0886,600,581
+P12,20.0,one antenna each,24,7200,6889,0.0432,600,593
+P12,20.0,one antenna each,27,7200,7080,0.0167,600,596
+P12,20.0,one antenna each,30,7200,7148,0.0072,600,600
+P12,20.0,two receive branches,3,7200,842,0.8831,600,194
+P12,20.0,two receive branches,6,7200,3602,0.4997,600,454
+P12,20.0,two receive branches,9,7200,5794,0.1953,600,551
+P12,20.0,two receive branches,12,7200,6813,0.0537,600,594
+P12,20.0,two receive branches,15,7200,7104,0.0133,600,597
+P12,20.0,two receive branches,18,7200,7179,0.0029,600,600
+P12,20.0,two receive branches,21,7200,7191,0.0012,600,600
+P12,20.0,two receive branches,24,7200,7196,0.0006,600,600
+P12,20.0,two receive branches,27,7200,7200,0.0,600,599
+P12,20.0,two receive branches,30,7200,7200,0.0,600,600
+P12,40.0,one antenna each,3,7200,0,1.0,600,3
+P12,40.0,one antenna each,6,7200,87,0.9879,600,73
+P12,40.0,one antenna each,9,7200,832,0.8844,600,246
+P12,40.0,one antenna each,12,7200,2550,0.6458,600,421
+P12,40.0,one antenna each,15,7200,4521,0.3721,600,507
+P12,40.0,one antenna each,18,7200,5827,0.1907,600,575
+P12,40.0,one antenna each,21,7200,6665,0.0743,600,590
+P12,40.0,one antenna each,24,7200,6990,0.0292,600,597
+P12,40.0,one antenna each,27,7200,7119,0.0112,600,594
+P12,40.0,one antenna each,30,7200,7183,0.0024,600,600
+P12,40.0,two receive branches,3,7200,226,0.9686,600,169
+P12,40.0,two receive branches,6,7200,2526,0.6492,600,445
+P12,40.0,two receive branches,9,7200,5398,0.2503,600,557
+P12,40.0,two receive branches,12,7200,6695,0.0701,600,588
+P12,40.0,two receive branches,15,7200,7055,0.0201,600,598
+P12,40.0,two receive branches,18,7200,7158,0.0058,600,597
+P12,40.0,two receive branches,21,7200,7181,0.0026,600,600
+P12,40.0,two receive branches,24,7200,7198,0.0003,600,600
+P12,40.0,two receive branches,27,7200,7198,0.0003,600,600
+P12,40.0,two receive branches,30,7200,7200,0.0,600,600
+Q12,0.0,one antenna each,3,7200,0,1.0,600,104
+Q12,0.0,one antenna each,6,7200,71,0.9901,600,587
+Q12,0.0,one antenna each,9,7200,6646,0.0769,600,599
+Q12,0.0,one antenna each,12,7200,7200,0.0,600,600
+Q12,0.0,one antenna each,15,7200,7200,0.0,600,600
+Q12,0.0,one antenna each,18,7200,7200,0.0,600,600
+Q12,0.0,one antenna each,21,7200,7200,0.0,600,600
+Q12,0.0,one antenna each,24,7200,7200,0.0,600,600
+Q12,0.0,one antenna each,27,7200,7200,0.0,600,600
+Q12,0.0,one antenna each,30,7200,7200,0.0,600,600
+Q12,0.0,two receive branches,3,7200,58,0.9919,600,586
+Q12,0.0,two receive branches,6,7200,6613,0.0815,600,600
+Q12,0.0,two receive branches,9,7200,7199,0.0001,600,600
+Q12,0.0,two receive branches,12,7200,7200,0.0,600,600
+Q12,0.0,two receive branches,15,7200,7200,0.0,600,600
+Q12,0.0,two receive branches,18,7200,7200,0.0,600,600
+Q12,0.0,two receive branches,21,7200,7200,0.0,600,600
+Q12,0.0,two receive branches,24,7200,7200,0.0,600,600
+Q12,0.0,two receive branches,27,7200,7200,0.0,600,600
+Q12,0.0,two receive branches,30,7200,7200,0.0,600,600
+Q12,2.0,one antenna each,3,7200,285,0.9604,600,151
+Q12,2.0,one antenna each,6,7200,1520,0.7889,600,310
+Q12,2.0,one antenna each,9,7200,3294,0.5425,600,422
+Q12,2.0,one antenna each,12,7200,4835,0.3285,600,475
+Q12,2.0,one antenna each,15,7200,5823,0.1913,600,532
+Q12,2.0,one antenna each,18,7200,6418,0.1086,600,557
+Q12,2.0,one antenna each,21,7200,6769,0.0599,600,570
+Q12,2.0,one antenna each,24,7200,6950,0.0347,600,591
+Q12,2.0,one antenna each,27,7200,7060,0.0194,600,599
+Q12,2.0,one antenna each,30,7200,7130,0.0097,600,596
+Q12,2.0,two receive branches,3,7200,1257,0.8254,600,372
+Q12,2.0,two receive branches,6,7200,3656,0.4922,600,525
+Q12,2.0,two receive branches,9,7200,5742,0.2025,600,564
+Q12,2.0,two receive branches,12,7200,6652,0.0761,600,587
+Q12,2.0,two receive branches,15,7200,7046,0.0214,600,598
+Q12,2.0,two receive branches,18,7200,7133,0.0093,600,595
+Q12,2.0,two receive branches,21,7200,7179,0.0029,600,600
+Q12,2.0,two receive branches,24,7200,7194,0.0008,600,600
+Q12,2.0,two receive branches,27,7200,7197,0.0004,600,600
+Q12,2.0,two receive branches,30,7200,7197,0.0004,600,600
+Q12,20.0,one antenna each,3,7200,2,0.9997,600,16
+Q12,20.0,one antenna each,6,7200,131,0.9818,600,112
+Q12,20.0,one antenna each,9,7200,980,0.8639,600,255
+Q12,20.0,one antenna each,12,7200,2379,0.6696,600,405
+Q12,20.0,one antenna each,15,7200,3779,0.4751,600,497
+Q12,20.0,one antenna each,18,7200,5028,0.3017,600,548
+Q12,20.0,one antenna each,21,7200,5839,0.189,600,575
+Q12,20.0,one antenna each,24,7200,6294,0.1258,600,597
+Q12,20.0,one antenna each,27,7200,6671,0.0735,600,599
+Q12,20.0,one antenna each,30,7200,6884,0.0439,600,596
+Q12,20.0,two receive branches,3,7200,182,0.9747,600,212
+Q12,20.0,two receive branches,6,7200,1927,0.7324,600,449
+Q12,20.0,two receive branches,9,7200,4602,0.3608,600,551
+Q12,20.0,two receive branches,12,7200,6252,0.1317,600,588
+Q12,20.0,two receive branches,15,7200,6854,0.0481,600,600
+Q12,20.0,two receive branches,18,7200,7057,0.0199,600,600
+Q12,20.0,two receive branches,21,7200,7133,0.0093,600,600
+Q12,20.0,two receive branches,24,7200,7155,0.0062,600,600
+Q12,20.0,two receive branches,27,7200,7155,0.0062,600,599
+Q12,20.0,two receive branches,30,7200,7167,0.0046,600,600
+Q12,40.0,one antenna each,3,7200,0,1.0,600,2
+Q12,40.0,one antenna each,6,7200,7,0.999,600,65
+Q12,40.0,one antenna each,9,7200,286,0.9603,600,220
+Q12,40.0,one antenna each,12,7200,1242,0.8275,600,415
+Q12,40.0,one antenna each,15,7200,2704,0.6244,600,514
+Q12,40.0,one antenna each,18,7200,4087,0.4324,600,572
+Q12,40.0,one antenna each,21,7200,5245,0.2715,600,591
+Q12,40.0,one antenna each,24,7200,5983,0.169,600,591
+Q12,40.0,one antenna each,27,7200,6505,0.0965,600,600
+Q12,40.0,one antenna each,30,7200,6774,0.0592,600,600
+Q12,40.0,two receive branches,3,7200,15,0.9979,600,167
+Q12,40.0,two receive branches,6,7200,873,0.8788,600,436
+Q12,40.0,two receive branches,9,7200,3535,0.509,600,553
+Q12,40.0,two receive branches,12,7200,5610,0.2208,600,586
+Q12,40.0,two receive branches,15,7200,6434,0.1064,600,596
+Q12,40.0,two receive branches,18,7200,6871,0.0457,600,598
+Q12,40.0,two receive branches,21,7200,7000,0.0278,600,600
+Q12,40.0,two receive branches,24,7200,7053,0.0204,600,600
+Q12,40.0,two receive branches,27,7200,7083,0.0162,600,600
+Q12,40.0,two receive branches,30,7200,7084,0.0161,600,600
+"Q25, 25 kHz",0.0,one antenna each,3,7200,0,1.0,600,133
+"Q25, 25 kHz",0.0,one antenna each,6,7200,4404,0.3883,600,593
+"Q25, 25 kHz",0.0,one antenna each,9,7200,7199,0.0001,600,600
+"Q25, 25 kHz",0.0,one antenna each,12,7200,7200,0.0,600,600
+"Q25, 25 kHz",0.0,one antenna each,15,7200,7200,0.0,600,600
+"Q25, 25 kHz",0.0,one antenna each,18,7200,7200,0.0,600,600
+"Q25, 25 kHz",0.0,one antenna each,21,7200,7200,0.0,600,600
+"Q25, 25 kHz",0.0,one antenna each,24,7200,7200,0.0,600,600
+"Q25, 25 kHz",0.0,one antenna each,27,7200,7200,0.0,600,600
+"Q25, 25 kHz",0.0,one antenna each,30,7200,7200,0.0,600,600
+"Q25, 25 kHz",0.0,two receive branches,3,7200,4435,0.384,600,591
+"Q25, 25 kHz",0.0,two receive branches,6,7200,7199,0.0001,600,598
+"Q25, 25 kHz",0.0,two receive branches,9,7200,7200,0.0,600,600
+"Q25, 25 kHz",0.0,two receive branches,12,7200,7200,0.0,600,600
+"Q25, 25 kHz",0.0,two receive branches,15,7200,7200,0.0,600,600
+"Q25, 25 kHz",0.0,two receive branches,18,7200,7200,0.0,600,600
+"Q25, 25 kHz",0.0,two receive branches,21,7200,7200,0.0,600,600
+"Q25, 25 kHz",0.0,two receive branches,24,7200,7200,0.0,600,600
+"Q25, 25 kHz",0.0,two receive branches,27,7200,7200,0.0,600,600
+"Q25, 25 kHz",0.0,two receive branches,30,7200,7200,0.0,600,600
+"Q25, 25 kHz",2.0,one antenna each,3,7200,952,0.8678,600,151
+"Q25, 25 kHz",2.0,one antenna each,6,7200,2566,0.6436,600,275
+"Q25, 25 kHz",2.0,one antenna each,9,7200,4255,0.409,600,417
+"Q25, 25 kHz",2.0,one antenna each,12,7200,5530,0.2319,600,476
+"Q25, 25 kHz",2.0,one antenna each,15,7200,6230,0.1347,600,534
+"Q25, 25 kHz",2.0,one antenna each,18,7200,6639,0.0779,600,554
+"Q25, 25 kHz",2.0,one antenna each,21,7200,6860,0.0472,600,573
+"Q25, 25 kHz",2.0,one antenna each,24,7200,6986,0.0297,600,590
+"Q25, 25 kHz",2.0,one antenna each,27,7200,7100,0.0139,600,591
+"Q25, 25 kHz",2.0,one antenna each,30,7200,7131,0.0096,600,600
+"Q25, 25 kHz",2.0,two receive branches,3,7200,2800,0.6111,600,372
+"Q25, 25 kHz",2.0,two receive branches,6,7200,5283,0.2662,600,512
+"Q25, 25 kHz",2.0,two receive branches,9,7200,6459,0.1029,600,576
+"Q25, 25 kHz",2.0,two receive branches,12,7200,6984,0.03,600,593
+"Q25, 25 kHz",2.0,two receive branches,15,7200,7138,0.0086,600,600
+"Q25, 25 kHz",2.0,two receive branches,18,7200,7184,0.0022,600,600
+"Q25, 25 kHz",2.0,two receive branches,21,7200,7196,0.0006,600,600
+"Q25, 25 kHz",2.0,two receive branches,24,7200,7199,0.0001,600,600
+"Q25, 25 kHz",2.0,two receive branches,27,7200,7199,0.0001,600,600
+"Q25, 25 kHz",2.0,two receive branches,30,7200,7200,0.0,600,600
+"Q25, 25 kHz",20.0,one antenna each,3,7200,32,0.9956,600,13
+"Q25, 25 kHz",20.0,one antenna each,6,7200,497,0.931,600,82
+"Q25, 25 kHz",20.0,one antenna each,9,7200,1775,0.7535,600,218
+"Q25, 25 kHz",20.0,one antenna each,12,7200,3416,0.5256,600,376
+"Q25, 25 kHz",20.0,one antenna each,15,7200,5055,0.2979,600,489
+"Q25, 25 kHz",20.0,one antenna each,18,7200,6000,0.1667,600,547
+"Q25, 25 kHz",20.0,one antenna each,21,7200,6663,0.0746,600,582
+"Q25, 25 kHz",20.0,one antenna each,24,7200,6974,0.0314,600,591
+"Q25, 25 kHz",20.0,one antenna each,27,7200,7113,0.0121,600,598
+"Q25, 25 kHz",20.0,one antenna each,30,7200,7161,0.0054,600,598
+"Q25, 25 kHz",20.0,two receive branches,3,7200,1002,0.8608,600,217
+"Q25, 25 kHz",20.0,two receive branches,6,7200,3853,0.4649,600,431
+"Q25, 25 kHz",20.0,two receive branches,9,7200,5972,0.1706,600,544
+"Q25, 25 kHz",20.0,two receive branches,12,7200,6865,0.0465,600,596
+"Q25, 25 kHz",20.0,two receive branches,15,7200,7122,0.0108,600,600
+"Q25, 25 kHz",20.0,two receive branches,18,7200,7176,0.0033,600,600
+"Q25, 25 kHz",20.0,two receive branches,21,7200,7195,0.0007,600,596
+"Q25, 25 kHz",20.0,two receive branches,24,7200,7199,0.0001,600,600
+"Q25, 25 kHz",20.0,two receive branches,27,7200,7200,0.0,600,600
+"Q25, 25 kHz",20.0,two receive branches,30,7200,7200,0.0,600,600
+"Q25, 25 kHz",40.0,one antenna each,3,7200,1,0.9999,600,5
+"Q25, 25 kHz",40.0,one antenna each,6,7200,69,0.9904,600,45
+"Q25, 25 kHz",40.0,one antenna each,9,7200,876,0.8783,600,210
+"Q25, 25 kHz",40.0,one antenna each,12,7200,2707,0.624,600,403
+"Q25, 25 kHz",40.0,one antenna each,15,7200,4744,0.3411,600,495
+"Q25, 25 kHz",40.0,one antenna each,18,7200,6117,0.1504,600,556
+"Q25, 25 kHz",40.0,one antenna each,21,7200,6696,0.07,600,584
+"Q25, 25 kHz",40.0,one antenna each,24,7200,7036,0.0228,600,592
+"Q25, 25 kHz",40.0,one antenna each,27,7200,7142,0.0081,600,598
+"Q25, 25 kHz",40.0,one antenna each,30,7200,7169,0.0043,600,598
+"Q25, 25 kHz",40.0,two receive branches,3,7200,311,0.9568,600,146
+"Q25, 25 kHz",40.0,two receive branches,6,7200,2919,0.5946,600,461
+"Q25, 25 kHz",40.0,two receive branches,9,7200,5738,0.2031,600,555
+"Q25, 25 kHz",40.0,two receive branches,12,7200,6804,0.055,600,588
+"Q25, 25 kHz",40.0,two receive branches,15,7200,7098,0.0142,600,596
+"Q25, 25 kHz",40.0,two receive branches,18,7200,7174,0.0036,600,600
+"Q25, 25 kHz",40.0,two receive branches,21,7200,7194,0.0008,600,600
+"Q25, 25 kHz",40.0,two receive branches,24,7200,7197,0.0004,600,600
+"Q25, 25 kHz",40.0,two receive branches,27,7200,7199,0.0001,600,600
+"Q25, 25 kHz",40.0,two receive branches,30,7200,7200,0.0,600,600

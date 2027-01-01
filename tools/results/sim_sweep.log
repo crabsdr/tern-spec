@@ -1,0 +1,91 @@
+Range  C/N  -2.0 dB  FER 1.000  heads 0/40  nv 0.645 q 697
+Range  C/N  -1.0 dB  FER 1.000  heads 0/40  nv 0.703 q 696
+Range  C/N   0.0 dB  FER 0.995  heads 0/40  nv 0.636 q 711
+Range  C/N   1.0 dB  FER 0.935  heads 0/40  nv 0.552 q 748
+Range  C/N   2.0 dB  FER 0.585  heads 0/40  nv 0.469 q 801
+Range  C/N   3.0 dB  FER 0.255  heads 8/40  nv 0.388 q 865
+Range  C/N   4.0 dB  FER 0.025  heads 25/40  nv 0.322 q 921
+Range  C/N   5.0 dB  FER 0.000  heads 37/40  nv 0.250 q 963
+Range  C/N   6.0 dB  FER 0.000  heads 40/40  nv 0.208 q 982
+Range  C/N   7.0 dB  FER 0.000  heads 40/40  nv 0.154 q 994
+Voice  C/N  -2.0 dB  FER 1.000  heads 0/40  nv 0.702 q 826
+Voice  C/N  -1.0 dB  FER 1.000  heads 0/40  nv 0.702 q 829
+Voice  C/N   0.0 dB  FER 1.000  heads 0/40  nv 0.641 q 832
+Voice  C/N   1.0 dB  FER 1.000  heads 0/40  nv 0.575 q 836
+Voice  C/N   2.0 dB  FER 0.995  heads 1/40  nv 0.476 q 852
+Voice  C/N   3.0 dB  FER 0.805  heads 8/40  nv 0.387 q 882
+Voice  C/N   4.0 dB  FER 0.435  heads 19/40  nv 0.329 q 919
+Voice  C/N   5.0 dB  FER 0.040  heads 35/40  nv 0.253 q 963
+Voice  C/N   6.0 dB  FER 0.005  heads 39/40  nv 0.196 q 983
+Voice  C/N   7.0 dB  FER 0.005  heads 40/40  nv 0.156 q 994
+Voice  C/N   8.0 dB  FER 0.050  heads 38/40  nv 0.129 q 995
+Voice  C/N   9.0 dB  FER 0.000  heads 40/40  nv 0.101 q 1000
+Voice  C/N  10.0 dB  FER 0.000  heads 40/40  nv 0.080 q 1000
+Voice  C/N  11.0 dB  FER 0.000  heads 40/40  nv 0.065 q 1000
+Clear  C/N  -2.0 dB  FER 1.000  heads 0/40  nv 0.677 q 964
+Clear  C/N  -1.0 dB  FER 1.000  heads 0/40  nv 0.716 q 963
+Clear  C/N   0.0 dB  FER 1.000  heads 0/40  nv 0.678 q 965
+Clear  C/N   1.0 dB  FER 1.000  heads 0/40  nv 0.557 q 963
+Clear  C/N   2.0 dB  FER 1.000  heads 0/40  nv 0.484 q 964
+Clear  C/N   3.0 dB  FER 1.000  heads 9/40  nv 0.399 q 965
+Clear  C/N   4.0 dB  FER 0.990  heads 21/40  nv 0.327 q 967
+Clear  C/N   5.0 dB  FER 0.860  heads 36/40  nv 0.251 q 976
+Clear  C/N   6.0 dB  FER 0.485  heads 37/40  nv 0.202 q 986
+Clear  C/N   7.0 dB  FER 0.120  heads 40/40  nv 0.157 q 995
+Clear  C/N   8.0 dB  FER 0.045  heads 40/40  nv 0.125 q 998
+Clear  C/N   9.0 dB  FER 0.005  heads 40/40  nv 0.097 q 1000
+Clear  C/N  10.0 dB  FER 0.005  heads 40/40  nv 0.083 q 1000
+Clear  C/N  11.0 dB  FER 0.000  heads 40/40  nv 0.067 q 1000
+Clear  C/N  12.0 dB  FER 0.000  heads 40/40  nv 0.055 q 1000
+Clear  C/N  13.0 dB  FER 0.000  heads 40/40  nv 0.043 q 1000
+Wide   C/N  -2.0 dB  FER 1.000  heads 0/40  nv 0.000 q 0
+Wide   C/N  -1.0 dB  FER 1.000  heads 0/40  nv 0.625 q 843
+Wide   C/N   0.0 dB  FER 1.000  heads 0/40  nv 0.603 q 844
+Wide   C/N   1.0 dB  FER 1.000  heads 0/40  nv 0.537 q 847
+Wide   C/N   2.0 dB  FER 0.995  heads 0/40  nv 0.438 q 861
+Wide   C/N   3.0 dB  FER 0.925  heads 10/40  nv 0.372 q 890
+Wide   C/N   4.0 dB  FER 0.485  heads 27/40  nv 0.292 q 933
+Wide   C/N   5.0 dB  FER 0.115  heads 34/40  nv 0.232 q 967
+Wide   C/N   6.0 dB  FER 0.010  heads 40/40  nv 0.183 q 986
+Wide   C/N   7.0 dB  FER 0.000  heads 40/40  nv 0.146 q 995
+Wide   C/N   8.0 dB  FER 0.000  heads 40/40  nv 0.115 q 998
+Wide   C/N   9.0 dB  FER 0.000  heads 40/40  nv 0.090 q 1000
+HD     C/N  -2.0 dB  FER 1.000  heads 0/40  nv 0.726 q 895
+HD     C/N  -1.0 dB  FER 1.000  heads 0/40  nv 0.665 q 898
+HD     C/N   0.0 dB  FER 1.000  heads 0/40  nv 0.575 q 896
+HD     C/N   1.0 dB  FER 1.000  heads 0/40  nv 0.516 q 896
+HD     C/N   2.0 dB  FER 1.000  heads 0/40  nv 0.436 q 899
+HD     C/N   3.0 dB  FER 0.995  heads 10/40  nv 0.362 q 914
+HD     C/N   4.0 dB  FER 0.910  heads 30/40  nv 0.297 q 940
+HD     C/N   5.0 dB  FER 0.425  heads 40/40  nv 0.234 q 967
+HD     C/N   6.0 dB  FER 0.090  heads 40/40  nv 0.183 q 987
+HD     C/N   7.0 dB  FER 0.015  heads 40/40  nv 0.145 q 995
+HD     C/N   8.0 dB  FER 0.000  heads 40/40  nv 0.113 q 998
+HD     C/N   9.0 dB  FER 0.005  heads 40/40  nv 0.089 q 1000
+HD     C/N  10.0 dB  FER 0.000  heads 40/40  nv 0.073 q 1000
+HD     C/N  11.0 dB  FER 0.000  heads 40/40  nv 0.057 q 1000
+
+Profile   C/N@1%FER  C/N@10%FER
+Range          4.2        3.4
+Voice          5.7        4.6
+Clear          8.7        7.2
+Wide           6.0        5.1
+HD             7.1        5.9
+
+Head frames (single head, narrow): C/N -> decoded fraction
+   -2.0 dB: 0/200 = 0.000
+   -1.0 dB: 0/200 = 0.000
+    0.0 dB: 0/200 = 0.000
+    1.0 dB: 0/200 = 0.000
+    2.0 dB: 1/200 = 0.005
+    3.0 dB: 45/200 = 0.225
+    4.0 dB: 122/200 = 0.610
+    5.0 dB: 182/200 = 0.910
+    6.0 dB: 196/200 = 0.980
+    7.0 dB: 200/200 = 1.000
+    8.0 dB: 158/160 = 0.988
+    9.0 dB: 160/160 = 1.000
+   10.0 dB: 120/120 = 1.000
+   11.0 dB: 120/120 = 1.000
+   12.0 dB: 40/40 = 1.000
+   13.0 dB: 40/40 = 1.000

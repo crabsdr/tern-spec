@@ -1,0 +1,11 @@
+build/
+tools/.venv/
+*.o
+*.a
+__pycache__/
+*.cs16
+*.s16
+*.wav
+ausgabe/
+output/
+.DS_Store

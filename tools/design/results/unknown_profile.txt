@@ -1,0 +1,30 @@
+tools/design/unknown_profile.c: speech in a profile the receiver does not know, 2000 transmissions of 100
+voice frames (8000 s of speech) per run. "before": lib/tern of 53d7b3d, which reports every VOICE
+frame the demodulator delivers. "after": with the rule of SPEC 7.2 in the link layer. The demodulator
+is the same in both, so its line is given once. Arguments: transmissions, voice frames, noise in Hz
+rms, sync word, profile named in the head.
+
+unknown_profile 2000 100 0 9D23 3
+demodulator delivered: HEAD 4030 (sent 4000), END 100 (sent 2000), VOICE L12 26, C12 37, O12 28, O25 28, DATA 31, DATA fast 40, DATA long 25, M17 LSF 0, STREAM 0, EOT 0
+before: link layer reported: heads 4000 (of them speech in profile 3: 4000), voice frames 65 (checksum good or none: 0), data frames 0, texts 0
+after:  link layer reported: heads 4000 (of them speech in profile 3: 4000), voice frames 0 (checksum good or none: 0), data frames 0, texts 0
+
+unknown_profile 2000 100 300 9D23 3
+demodulator delivered: HEAD 4022 (sent 4000), END 104 (sent 2000), VOICE L12 45, C12 52, O12 34, O25 22, DATA 24, DATA fast 14, DATA long 33, M17 LSF 0, STREAM 0, EOT 0
+before: link layer reported: heads 4006 (of them speech in profile 3: 4006), voice frames 89 (checksum good or none: 3), data frames 0, texts 0
+after:  link layer reported: heads 4006 (of them speech in profile 3: 4006), voice frames 0 (checksum good or none: 0), data frames 0, texts 0
+
+unknown_profile 2000 100 0 EE12 7
+demodulator delivered: HEAD 4019 (sent 4000), END 22 (sent 2000), VOICE L12 22, C12 29, O12 21, O25 125, DATA 68, DATA fast 36, DATA long 28, M17 LSF 0, STREAM 0, EOT 0
+before: link layer reported: heads 4000 (of them speech in profile 7: 4000), voice frames 50 (checksum good or none: 0), data frames 0, texts 0
+after:  link layer reported: heads 4000 (of them speech in profile 7: 4000), voice frames 0 (checksum good or none: 0), data frames 0, texts 0
+
+unknown_profile 2000 100 0 D271 7
+demodulator delivered: HEAD 4035 (sent 4000), END 13 (sent 2000), VOICE L12 69, C12 26, O12 123, O25 28, DATA 39, DATA fast 45, DATA long 24, M17 LSF 0, STREAM 94, EOT 9
+before: link layer reported: heads 4000 (of them speech in profile 7: 4000), voice frames 161 (checksum good or none: 12), data frames 0, texts 0
+after:  link layer reported: heads 4000 (of them speech in profile 7: 4000), voice frames 3 (checksum good or none: 0), data frames 0, texts 0
+
+unknown_profile 2000 100 0 C725 7
+demodulator delivered: HEAD 4022 (sent 4000), END 11 (sent 2000), VOICE L12 23, C12 61, O12 24, O25 615, DATA 41, DATA fast 30, DATA long 35, M17 LSF 0, STREAM 0, EOT 0
+before: link layer reported: heads 4000 (of them speech in profile 7: 4000), voice frames 85 (checksum good or none: 1), data frames 0, texts 0
+after:  link layer reported: heads 4000 (of them speech in profile 7: 4000), voice frames 0 (checksum good or none: 0), data frames 0, texts 0

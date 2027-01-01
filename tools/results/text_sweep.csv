@@ -1,0 +1,785 @@
+layout,bytes,copies,channel,cn,tx,frames,frames_ok,frames_comb,head_any,head_comb,msg_ok,msg_comb
+"DATA, as today (rate 0.48)",40,1,no fading,1,400,1200,0,0,0,42,0,0
+"DATA, as today (rate 0.48)",40,1,no fading,2,400,1200,17,17,18,194,0,0
+"DATA, as today (rate 0.48)",40,1,no fading,3,400,1200,271,271,187,298,3,5
+"DATA, as today (rate 0.48)",40,1,no fading,4,400,1200,789,789,358,370,109,114
+"DATA, as today (rate 0.48)",40,1,no fading,5,400,1200,1118,1118,395,395,333,333
+"DATA, as today (rate 0.48)",40,1,no fading,6,400,1200,1186,1186,398,398,391,391
+"DATA, as today (rate 0.48)",40,1,no fading,7,400,1200,1200,1200,400,400,400,400
+"DATA, as today (rate 0.48)",40,1,no fading,8,400,1200,1199,1199,400,400,399,399
+"DATA, as today (rate 0.48)",40,1,"fading, 2 Hz",3,400,1200,282,282,179,195,49,49
+"DATA, as today (rate 0.48)",40,1,"fading, 2 Hz",6,400,1200,570,570,289,294,118,118
+"DATA, as today (rate 0.48)",40,1,"fading, 2 Hz",9,400,1200,846,847,366,367,214,216
+"DATA, as today (rate 0.48)",40,1,"fading, 2 Hz",12,400,1200,954,954,376,376,260,260
+"DATA, as today (rate 0.48)",40,1,"fading, 2 Hz",15,400,1200,1078,1078,395,396,312,312
+"DATA, as today (rate 0.48)",40,1,"fading, 2 Hz",18,400,1200,1135,1135,397,397,353,353
+"DATA, as today (rate 0.48)",40,1,"fading, 2 Hz",21,400,1200,1164,1164,399,399,375,375
+"DATA, as today (rate 0.48)",40,1,"fading, 2 Hz",24,400,1200,1179,1179,399,399,382,382
+"DATA, as today (rate 0.48)",40,1,"fading, 2 Hz",27,400,1200,1179,1179,399,399,385,385
+"DATA, as today (rate 0.48)",40,1,"fading, 2 Hz",30,400,1200,1196,1196,400,400,396,396
+"DATA, as today (rate 0.48)",40,1,"fading, 20 Hz",3,400,1200,46,46,32,60,0,0
+"DATA, as today (rate 0.48)",40,1,"fading, 20 Hz",6,400,1200,287,287,176,225,3,5
+"DATA, as today (rate 0.48)",40,1,"fading, 20 Hz",9,400,1200,590,590,317,337,57,60
+"DATA, as today (rate 0.48)",40,1,"fading, 20 Hz",12,400,1200,876,876,369,371,174,176
+"DATA, as today (rate 0.48)",40,1,"fading, 20 Hz",15,400,1200,1045,1045,388,389,282,283
+"DATA, as today (rate 0.48)",40,1,"fading, 20 Hz",18,400,1200,1123,1124,393,393,343,344
+"DATA, as today (rate 0.48)",40,1,"fading, 20 Hz",21,400,1200,1174,1174,398,398,379,379
+"DATA, as today (rate 0.48)",40,1,"fading, 20 Hz",24,400,1200,1188,1188,398,398,392,392
+"DATA, as today (rate 0.48)",40,1,"fading, 20 Hz",27,400,1200,1195,1195,399,399,397,397
+"DATA, as today (rate 0.48)",40,1,"fading, 20 Hz",30,400,1200,1199,1199,400,400,399,399
+"DATA, as today (rate 0.48)",40,2,no fading,1,400,1200,2,24,0,86,0,0
+"DATA, as today (rate 0.48)",40,2,no fading,2,400,1200,46,366,32,290,0,29
+"DATA, as today (rate 0.48)",40,2,no fading,3,400,1200,495,974,283,374,29,254
+"DATA, as today (rate 0.48)",40,2,no fading,4,400,1200,1062,1184,398,399,285,387
+"DATA, as today (rate 0.48)",40,2,no fading,5,400,1200,1194,1200,400,400,394,400
+"DATA, as today (rate 0.48)",40,2,no fading,6,400,1200,1199,1200,400,400,399,400
+"DATA, as today (rate 0.48)",40,2,no fading,7,400,1200,1200,1200,400,400,400,400
+"DATA, as today (rate 0.48)",40,2,no fading,8,400,1200,1200,1200,400,400,400,400
+"DATA, as today (rate 0.48)",40,2,"fading, 2 Hz",3,400,1200,530,607,290,314,98,128
+"DATA, as today (rate 0.48)",40,2,"fading, 2 Hz",6,400,1200,871,924,383,388,226,239
+"DATA, as today (rate 0.48)",40,2,"fading, 2 Hz",9,400,1200,1059,1075,396,397,307,318
+"DATA, as today (rate 0.48)",40,2,"fading, 2 Hz",12,400,1200,1160,1170,399,399,369,375
+"DATA, as today (rate 0.48)",40,2,"fading, 2 Hz",15,400,1200,1185,1188,400,400,386,389
+"DATA, as today (rate 0.48)",40,2,"fading, 2 Hz",18,400,1200,1197,1198,400,400,398,398
+"DATA, as today (rate 0.48)",40,2,"fading, 2 Hz",21,400,1200,1196,1198,400,400,396,398
+"DATA, as today (rate 0.48)",40,2,"fading, 2 Hz",24,400,1200,1199,1199,400,400,399,399
+"DATA, as today (rate 0.48)",40,2,"fading, 2 Hz",27,400,1200,1199,1199,400,400,399,399
+"DATA, as today (rate 0.48)",40,2,"fading, 2 Hz",30,400,1200,1200,1200,400,400,400,400
+"DATA, as today (rate 0.48)",40,2,"fading, 20 Hz",3,400,1200,97,172,75,135,0,2
+"DATA, as today (rate 0.48)",40,2,"fading, 20 Hz",6,400,1200,459,643,278,326,24,75
+"DATA, as today (rate 0.48)",40,2,"fading, 20 Hz",9,400,1200,862,1000,381,387,152,248
+"DATA, as today (rate 0.48)",40,2,"fading, 20 Hz",12,400,1200,1105,1152,393,395,324,362
+"DATA, as today (rate 0.48)",40,2,"fading, 20 Hz",15,400,1200,1179,1191,400,400,381,392
+"DATA, as today (rate 0.48)",40,2,"fading, 20 Hz",18,400,1200,1198,1200,400,400,398,400
+"DATA, as today (rate 0.48)",40,2,"fading, 20 Hz",21,400,1200,1199,1199,400,400,399,399
+"DATA, as today (rate 0.48)",40,2,"fading, 20 Hz",24,400,1200,1199,1200,400,400,399,400
+"DATA, as today (rate 0.48)",40,2,"fading, 20 Hz",27,400,1200,1200,1200,400,400,400,400
+"DATA, as today (rate 0.48)",40,2,"fading, 20 Hz",30,400,1200,1200,1200,400,400,400,400
+"DATA, as today (rate 0.48)",160,1,no fading,1,400,4000,3,3,1,29,0,0
+"DATA, as today (rate 0.48)",160,1,no fading,2,400,4000,84,84,26,170,0,0
+"DATA, as today (rate 0.48)",160,1,no fading,3,400,4000,983,985,182,300,0,0
+"DATA, as today (rate 0.48)",160,1,no fading,4,400,4000,2829,2831,376,387,13,13
+"DATA, as today (rate 0.48)",160,1,no fading,5,400,4000,3762,3762,399,399,231,231
+"DATA, as today (rate 0.48)",160,1,no fading,6,400,4000,3971,3971,400,400,375,375
+"DATA, as today (rate 0.48)",160,1,no fading,7,400,4000,3998,3998,400,400,398,398
+"DATA, as today (rate 0.48)",160,1,no fading,8,400,4000,3999,3999,400,400,399,399
+"DATA, as today (rate 0.48)",160,1,"fading, 2 Hz",3,400,4000,1079,1079,207,227,2,2
+"DATA, as today (rate 0.48)",160,1,"fading, 2 Hz",6,400,4000,2121,2121,311,320,23,23
+"DATA, as today (rate 0.48)",160,1,"fading, 2 Hz",9,400,4000,3001,3001,380,380,81,81
+"DATA, as today (rate 0.48)",160,1,"fading, 2 Hz",12,400,4000,3440,3441,392,393,149,149
+"DATA, as today (rate 0.48)",160,1,"fading, 2 Hz",15,400,4000,3654,3654,398,399,204,204
+"DATA, as today (rate 0.48)",160,1,"fading, 2 Hz",18,400,4000,3807,3807,399,399,263,263
+"DATA, as today (rate 0.48)",160,1,"fading, 2 Hz",21,400,4000,3884,3884,400,400,320,320
+"DATA, as today (rate 0.48)",160,1,"fading, 2 Hz",24,400,4000,3947,3947,400,400,356,356
+"DATA, as today (rate 0.48)",160,1,"fading, 2 Hz",27,400,4000,3973,3973,400,400,373,373
+"DATA, as today (rate 0.48)",160,1,"fading, 2 Hz",30,400,4000,3983,3983,400,400,384,384
+"DATA, as today (rate 0.48)",160,1,"fading, 20 Hz",3,400,4000,224,224,45,75,0,0
+"DATA, as today (rate 0.48)",160,1,"fading, 20 Hz",6,400,4000,1135,1136,183,240,0,0
+"DATA, as today (rate 0.48)",160,1,"fading, 20 Hz",9,400,4000,2176,2178,322,338,3,3
+"DATA, as today (rate 0.48)",160,1,"fading, 20 Hz",12,400,4000,3094,3095,385,386,34,34
+"DATA, as today (rate 0.48)",160,1,"fading, 20 Hz",15,400,4000,3618,3618,394,395,164,164
+"DATA, as today (rate 0.48)",160,1,"fading, 20 Hz",18,400,4000,3883,3883,400,400,307,307
+"DATA, as today (rate 0.48)",160,1,"fading, 20 Hz",21,400,4000,3963,3963,400,400,370,370
+"DATA, as today (rate 0.48)",160,1,"fading, 20 Hz",24,400,4000,3981,3981,400,400,388,388
+"DATA, as today (rate 0.48)",160,1,"fading, 20 Hz",27,400,4000,3996,3996,400,400,398,398
+"DATA, as today (rate 0.48)",160,1,"fading, 20 Hz",30,400,4000,3997,3997,400,400,398,398
+"DATA, as today (rate 0.48)",160,2,no fading,1,400,4000,5,153,0,110,0,0
+"DATA, as today (rate 0.48)",160,2,no fading,2,400,4000,191,1774,40,318,0,5
+"DATA, as today (rate 0.48)",160,2,no fading,3,400,4000,1738,3601,283,392,0,196
+"DATA, as today (rate 0.48)",160,2,no fading,4,400,4000,3653,3979,399,400,166,382
+"DATA, as today (rate 0.48)",160,2,no fading,5,400,4000,3987,4000,400,400,387,400
+"DATA, as today (rate 0.48)",160,2,no fading,6,400,4000,4000,4000,400,400,400,400
+"DATA, as today (rate 0.48)",160,2,no fading,7,400,4000,4000,4000,400,400,400,400
+"DATA, as today (rate 0.48)",160,2,no fading,8,400,4000,4000,4000,400,400,400,400
+"DATA, as today (rate 0.48)",160,2,"fading, 2 Hz",3,400,4000,1984,2198,316,338,15,24
+"DATA, as today (rate 0.48)",160,2,"fading, 2 Hz",6,400,4000,3115,3272,382,385,101,132
+"DATA, as today (rate 0.48)",160,2,"fading, 2 Hz",9,400,4000,3695,3769,397,398,241,274
+"DATA, as today (rate 0.48)",160,2,"fading, 2 Hz",12,400,4000,3897,3919,400,400,321,338
+"DATA, as today (rate 0.48)",160,2,"fading, 2 Hz",15,400,4000,3956,3975,400,400,367,380
+"DATA, as today (rate 0.48)",160,2,"fading, 2 Hz",18,400,4000,3991,3996,400,400,391,396
+"DATA, as today (rate 0.48)",160,2,"fading, 2 Hz",21,400,4000,3997,3998,400,400,398,399
+"DATA, as today (rate 0.48)",160,2,"fading, 2 Hz",24,400,4000,3999,4000,400,400,399,400
+"DATA, as today (rate 0.48)",160,2,"fading, 2 Hz",27,400,4000,4000,4000,400,400,400,400
+"DATA, as today (rate 0.48)",160,2,"fading, 2 Hz",30,400,4000,4000,4000,400,400,400,400
+"DATA, as today (rate 0.48)",160,2,"fading, 20 Hz",3,400,4000,479,866,76,134,0,0
+"DATA, as today (rate 0.48)",160,2,"fading, 20 Hz",6,400,4000,1853,2589,289,350,0,11
+"DATA, as today (rate 0.48)",160,2,"fading, 20 Hz",9,400,4000,3216,3655,387,395,50,181
+"DATA, as today (rate 0.48)",160,2,"fading, 20 Hz",12,400,4000,3784,3919,399,400,240,340
+"DATA, as today (rate 0.48)",160,2,"fading, 20 Hz",15,400,4000,3964,3985,400,400,367,387
+"DATA, as today (rate 0.48)",160,2,"fading, 20 Hz",18,400,4000,3995,3997,400,400,396,398
+"DATA, as today (rate 0.48)",160,2,"fading, 20 Hz",21,400,4000,3999,4000,400,400,399,400
+"DATA, as today (rate 0.48)",160,2,"fading, 20 Hz",24,400,4000,4000,4000,400,400,400,400
+"DATA, as today (rate 0.48)",160,2,"fading, 20 Hz",27,400,4000,4000,4000,400,400,400,400
+"DATA, as today (rate 0.48)",160,2,"fading, 20 Hz",30,400,4000,4000,4000,400,400,400,400
+DATA spread over 4 (rate 0.48),40,1,no fading,1,400,1600,0,0,0,34,0,0
+DATA spread over 4 (rate 0.48),40,1,no fading,2,400,1600,15,15,13,167,0,0
+DATA spread over 4 (rate 0.48),40,1,no fading,3,400,1600,341,342,181,313,4,6
+DATA spread over 4 (rate 0.48),40,1,no fading,4,400,1600,1208,1209,367,380,162,169
+DATA spread over 4 (rate 0.48),40,1,no fading,5,400,1600,1542,1542,397,397,364,364
+DATA spread over 4 (rate 0.48),40,1,no fading,6,400,1600,1592,1592,400,400,395,395
+DATA spread over 4 (rate 0.48),40,1,no fading,7,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,1,no fading,8,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,1,"fading, 2 Hz",3,400,1600,352,352,195,210,65,65
+DATA spread over 4 (rate 0.48),40,1,"fading, 2 Hz",6,400,1600,733,733,310,313,145,146
+DATA spread over 4 (rate 0.48),40,1,"fading, 2 Hz",9,400,1600,1054,1054,371,372,239,240
+DATA spread over 4 (rate 0.48),40,1,"fading, 2 Hz",12,400,1600,1358,1358,386,386,319,319
+DATA spread over 4 (rate 0.48),40,1,"fading, 2 Hz",15,400,1600,1408,1408,399,399,339,339
+DATA spread over 4 (rate 0.48),40,1,"fading, 2 Hz",18,400,1600,1529,1529,399,399,370,370
+DATA spread over 4 (rate 0.48),40,1,"fading, 2 Hz",21,400,1600,1578,1578,400,400,389,389
+DATA spread over 4 (rate 0.48),40,1,"fading, 2 Hz",24,400,1600,1593,1593,400,400,397,397
+DATA spread over 4 (rate 0.48),40,1,"fading, 2 Hz",27,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,1,"fading, 2 Hz",30,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,1,"fading, 20 Hz",3,400,1600,2,2,43,73,0,0
+DATA spread over 4 (rate 0.48),40,1,"fading, 20 Hz",6,400,1600,194,194,184,226,7,12
+DATA spread over 4 (rate 0.48),40,1,"fading, 20 Hz",9,400,1600,745,745,322,341,87,91
+DATA spread over 4 (rate 0.48),40,1,"fading, 20 Hz",12,400,1600,1277,1277,373,380,268,272
+DATA spread over 4 (rate 0.48),40,1,"fading, 20 Hz",15,400,1600,1513,1513,397,397,365,365
+DATA spread over 4 (rate 0.48),40,1,"fading, 20 Hz",18,400,1600,1554,1554,398,398,385,385
+DATA spread over 4 (rate 0.48),40,1,"fading, 20 Hz",21,400,1600,1598,1598,399,399,397,397
+DATA spread over 4 (rate 0.48),40,1,"fading, 20 Hz",24,400,1600,1596,1596,400,400,399,399
+DATA spread over 4 (rate 0.48),40,1,"fading, 20 Hz",27,400,1600,1596,1596,400,400,399,399
+DATA spread over 4 (rate 0.48),40,1,"fading, 20 Hz",30,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,2,no fading,1,400,1600,0,22,0,91,0,0
+DATA spread over 4 (rate 0.48),40,2,no fading,2,400,1600,26,560,36,290,0,54
+DATA spread over 4 (rate 0.48),40,2,no fading,3,400,1600,622,1412,293,392,21,300
+DATA spread over 4 (rate 0.48),40,2,no fading,4,400,1600,1501,1586,395,398,315,392
+DATA spread over 4 (rate 0.48),40,2,no fading,5,400,1600,1595,1600,400,400,396,400
+DATA spread over 4 (rate 0.48),40,2,no fading,6,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,2,no fading,7,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,2,no fading,8,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,2,"fading, 2 Hz",3,400,1600,526,703,305,324,94,140
+DATA spread over 4 (rate 0.48),40,2,"fading, 2 Hz",6,400,1600,1153,1358,385,386,258,319
+DATA spread over 4 (rate 0.48),40,2,"fading, 2 Hz",9,400,1600,1438,1527,398,398,341,375
+DATA spread over 4 (rate 0.48),40,2,"fading, 2 Hz",12,400,1600,1532,1583,400,400,371,394
+DATA spread over 4 (rate 0.48),40,2,"fading, 2 Hz",15,400,1600,1581,1596,400,400,390,399
+DATA spread over 4 (rate 0.48),40,2,"fading, 2 Hz",18,400,1600,1592,1599,400,400,397,399
+DATA spread over 4 (rate 0.48),40,2,"fading, 2 Hz",21,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,2,"fading, 2 Hz",24,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,2,"fading, 2 Hz",27,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,2,"fading, 2 Hz",30,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,2,"fading, 20 Hz",3,400,1600,3,71,74,153,0,3
+DATA spread over 4 (rate 0.48),40,2,"fading, 20 Hz",6,400,1600,274,919,279,334,16,160
+DATA spread over 4 (rate 0.48),40,2,"fading, 20 Hz",9,400,1600,1116,1457,379,387,192,344
+DATA spread over 4 (rate 0.48),40,2,"fading, 20 Hz",12,400,1600,1544,1586,398,398,363,392
+DATA spread over 4 (rate 0.48),40,2,"fading, 20 Hz",15,400,1600,1597,1600,400,400,397,400
+DATA spread over 4 (rate 0.48),40,2,"fading, 20 Hz",18,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,2,"fading, 20 Hz",21,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,2,"fading, 20 Hz",24,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,2,"fading, 20 Hz",27,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),40,2,"fading, 20 Hz",30,400,1600,1600,1600,400,400,400,400
+DATA spread over 4 (rate 0.48),160,1,no fading,1,400,4000,0,0,1,36,0,0
+DATA spread over 4 (rate 0.48),160,1,no fading,2,400,4000,41,41,22,164,0,0
+DATA spread over 4 (rate 0.48),160,1,no fading,3,400,4000,954,955,172,306,0,0
+DATA spread over 4 (rate 0.48),160,1,no fading,4,400,4000,3063,3065,384,396,45,45
+DATA spread over 4 (rate 0.48),160,1,no fading,5,400,4000,3877,3878,399,399,313,314
+DATA spread over 4 (rate 0.48),160,1,no fading,6,400,4000,3992,3992,400,400,395,395
+DATA spread over 4 (rate 0.48),160,1,no fading,7,400,4000,3998,3998,400,400,399,399
+DATA spread over 4 (rate 0.48),160,1,no fading,8,400,4000,4000,4000,400,400,400,400
+DATA spread over 4 (rate 0.48),160,1,"fading, 2 Hz",3,400,4000,913,914,224,242,7,7
+DATA spread over 4 (rate 0.48),160,1,"fading, 2 Hz",6,400,4000,1861,1861,325,333,34,35
+DATA spread over 4 (rate 0.48),160,1,"fading, 2 Hz",9,400,4000,2640,2641,372,374,114,114
+DATA spread over 4 (rate 0.48),160,1,"fading, 2 Hz",12,400,4000,3324,3325,389,390,215,215
+DATA spread over 4 (rate 0.48),160,1,"fading, 2 Hz",15,400,4000,3648,3649,398,398,268,268
+DATA spread over 4 (rate 0.48),160,1,"fading, 2 Hz",18,400,4000,3860,3860,400,400,338,338
+DATA spread over 4 (rate 0.48),160,1,"fading, 2 Hz",21,400,4000,3947,3947,400,400,374,374
+DATA spread over 4 (rate 0.48),160,1,"fading, 2 Hz",24,400,4000,3966,3966,400,400,380,380
+DATA spread over 4 (rate 0.48),160,1,"fading, 2 Hz",27,400,4000,3984,3984,400,400,391,391
+DATA spread over 4 (rate 0.48),160,1,"fading, 2 Hz",30,400,4000,3997,3997,400,400,398,398
+DATA spread over 4 (rate 0.48),160,1,"fading, 20 Hz",3,400,4000,8,8,42,69,0,0
+DATA spread over 4 (rate 0.48),160,1,"fading, 20 Hz",6,400,4000,488,488,183,225,0,0
+DATA spread over 4 (rate 0.48),160,1,"fading, 20 Hz",9,400,4000,2105,2108,326,343,20,20
+DATA spread over 4 (rate 0.48),160,1,"fading, 20 Hz",12,400,4000,3375,3375,381,384,167,168
+DATA spread over 4 (rate 0.48),160,1,"fading, 20 Hz",15,400,4000,3839,3839,398,398,315,315
+DATA spread over 4 (rate 0.48),160,1,"fading, 20 Hz",18,400,4000,3973,3973,400,400,384,384
+DATA spread over 4 (rate 0.48),160,1,"fading, 20 Hz",21,400,4000,3994,3994,400,400,397,397
+DATA spread over 4 (rate 0.48),160,1,"fading, 20 Hz",24,400,4000,3992,3992,400,400,396,396
+DATA spread over 4 (rate 0.48),160,1,"fading, 20 Hz",27,400,4000,3998,3998,400,400,399,399
+DATA spread over 4 (rate 0.48),160,1,"fading, 20 Hz",30,400,4000,4000,4000,400,400,400,400
+DATA spread over 4 (rate 0.48),160,2,no fading,1,400,4000,0,80,1,101,0,0
+DATA spread over 4 (rate 0.48),160,2,no fading,2,400,4000,72,1723,29,309,0,8
+DATA spread over 4 (rate 0.48),160,2,no fading,3,400,4000,1706,3786,299,392,0,298
+DATA spread over 4 (rate 0.48),160,2,no fading,4,400,4000,3773,3989,397,399,233,394
+DATA spread over 4 (rate 0.48),160,2,no fading,5,400,4000,3998,4000,400,400,398,400
+DATA spread over 4 (rate 0.48),160,2,no fading,6,400,4000,4000,4000,400,400,400,400
+DATA spread over 4 (rate 0.48),160,2,no fading,7,400,4000,4000,4000,400,400,400,400
+DATA spread over 4 (rate 0.48),160,2,no fading,8,400,4000,4000,4000,400,400,400,400
+DATA spread over 4 (rate 0.48),160,2,"fading, 2 Hz",3,400,4000,1560,2016,307,324,17,56
+DATA spread over 4 (rate 0.48),160,2,"fading, 2 Hz",6,400,4000,2894,3384,383,386,113,226
+DATA spread over 4 (rate 0.48),160,2,"fading, 2 Hz",9,400,4000,3550,3827,399,400,239,335
+DATA spread over 4 (rate 0.48),160,2,"fading, 2 Hz",12,400,4000,3857,3961,400,400,338,383
+DATA spread over 4 (rate 0.48),160,2,"fading, 2 Hz",15,400,4000,3957,3992,400,400,376,396
+DATA spread over 4 (rate 0.48),160,2,"fading, 2 Hz",18,400,4000,3989,3999,400,400,391,399
+DATA spread over 4 (rate 0.48),160,2,"fading, 2 Hz",21,400,4000,4000,4000,400,400,400,400
+DATA spread over 4 (rate 0.48),160,2,"fading, 2 Hz",24,400,4000,3999,4000,400,400,399,400
+DATA spread over 4 (rate 0.48),160,2,"fading, 2 Hz",27,400,4000,4000,4000,400,400,400,400
+DATA spread over 4 (rate 0.48),160,2,"fading, 2 Hz",30,400,4000,4000,4000,400,400,400,400
+DATA spread over 4 (rate 0.48),160,2,"fading, 20 Hz",3,400,4000,24,274,85,147,0,0
+DATA spread over 4 (rate 0.48),160,2,"fading, 20 Hz",6,400,4000,874,2842,285,351,0,86
+DATA spread over 4 (rate 0.48),160,2,"fading, 20 Hz",9,400,4000,3091,3862,386,397,79,339
+DATA spread over 4 (rate 0.48),160,2,"fading, 20 Hz",12,400,4000,3921,3987,399,400,345,393
+DATA spread over 4 (rate 0.48),160,2,"fading, 20 Hz",15,400,4000,3992,3996,400,400,396,399
+DATA spread over 4 (rate 0.48),160,2,"fading, 20 Hz",18,400,4000,4000,4000,400,400,400,400
+DATA spread over 4 (rate 0.48),160,2,"fading, 20 Hz",21,400,4000,4000,4000,400,400,400,400
+DATA spread over 4 (rate 0.48),160,2,"fading, 20 Hz",24,400,4000,4000,4000,400,400,400,400
+DATA spread over 4 (rate 0.48),160,2,"fading, 20 Hz",27,400,4000,4000,4000,400,400,400,400
+DATA spread over 4 (rate 0.48),160,2,"fading, 20 Hz",30,400,4000,4000,4000,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,1,no fading,1,400,1600,5,5,0,49,0,0
+"128 bits, spread over 4 (rate 0.39)",40,1,no fading,2,400,1600,189,189,14,185,0,0
+"128 bits, spread over 4 (rate 0.39)",40,1,no fading,3,400,1600,1037,1037,169,313,59,126
+"128 bits, spread over 4 (rate 0.39)",40,1,no fading,4,400,1600,1498,1498,371,380,334,342
+"128 bits, spread over 4 (rate 0.39)",40,1,no fading,5,400,1600,1577,1577,399,399,391,391
+"128 bits, spread over 4 (rate 0.39)",40,1,no fading,6,400,1600,1596,1596,400,400,399,399
+"128 bits, spread over 4 (rate 0.39)",40,1,no fading,7,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,1,no fading,8,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 2 Hz",3,400,1600,421,422,202,220,67,71
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 2 Hz",6,400,1600,884,885,311,317,184,185
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 2 Hz",9,400,1600,1163,1163,365,365,263,263
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 2 Hz",12,400,1600,1399,1399,391,392,330,331
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 2 Hz",15,400,1600,1459,1459,392,392,352,352
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 2 Hz",18,400,1600,1564,1564,400,400,383,383
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 2 Hz",21,400,1600,1561,1561,400,400,387,387
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 2 Hz",24,400,1600,1591,1591,400,400,397,397
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 2 Hz",27,400,1600,1592,1592,400,400,398,398
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 2 Hz",30,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 20 Hz",3,400,1600,27,27,39,66,0,0
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 20 Hz",6,400,1600,410,410,189,227,25,38
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 20 Hz",9,400,1600,1072,1074,326,342,181,189
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 20 Hz",12,400,1600,1431,1431,378,381,330,333
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 20 Hz",15,400,1600,1558,1558,395,395,387,387
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 20 Hz",18,400,1600,1576,1576,399,399,394,394
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 20 Hz",21,400,1600,1592,1592,397,397,397,397
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 20 Hz",24,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 20 Hz",27,400,1600,1596,1596,399,399,399,399
+"128 bits, spread over 4 (rate 0.39)",40,1,"fading, 20 Hz",30,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,2,no fading,1,400,1600,7,157,1,107,0,9
+"128 bits, spread over 4 (rate 0.39)",40,2,no fading,2,400,1600,322,1046,28,289,0,164
+"128 bits, spread over 4 (rate 0.39)",40,2,no fading,3,400,1600,1347,1540,289,388,199,368
+"128 bits, spread over 4 (rate 0.39)",40,2,no fading,4,400,1600,1592,1600,399,400,392,400
+"128 bits, spread over 4 (rate 0.39)",40,2,no fading,5,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,2,no fading,6,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,2,no fading,7,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,2,no fading,8,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 2 Hz",3,400,1600,699,839,291,302,123,169
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 2 Hz",6,400,1600,1276,1357,379,380,293,324
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 2 Hz",9,400,1600,1489,1550,399,399,361,385
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 2 Hz",12,400,1600,1574,1595,399,399,390,397
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 2 Hz",15,400,1600,1594,1599,400,400,397,399
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 2 Hz",18,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 2 Hz",21,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 2 Hz",24,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 2 Hz",27,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 2 Hz",30,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 20 Hz",3,400,1600,49,213,67,141,2,13
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 20 Hz",6,400,1600,734,1219,275,334,69,247
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 20 Hz",9,400,1600,1436,1541,386,391,314,377
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 20 Hz",12,400,1600,1581,1593,400,400,389,397
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 20 Hz",15,400,1600,1591,1592,400,400,397,398
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 20 Hz",18,400,1600,1599,1600,400,400,399,400
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 20 Hz",21,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 20 Hz",24,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 20 Hz",27,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",40,2,"fading, 20 Hz",30,400,1600,1600,1600,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,1,no fading,1,400,5200,22,22,0,38,0,0
+"128 bits, spread over 4 (rate 0.39)",160,1,no fading,2,400,5200,864,868,18,179,0,0
+"128 bits, spread over 4 (rate 0.39)",160,1,no fading,3,400,5200,3664,3669,198,320,8,18
+"128 bits, spread over 4 (rate 0.39)",160,1,no fading,4,400,5200,4987,4991,371,384,266,280
+"128 bits, spread over 4 (rate 0.39)",160,1,no fading,5,400,5200,5178,5178,399,399,388,388
+"128 bits, spread over 4 (rate 0.39)",160,1,no fading,6,400,5200,5190,5190,400,400,397,397
+"128 bits, spread over 4 (rate 0.39)",160,1,no fading,7,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,1,no fading,8,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 2 Hz",3,400,5200,1601,1602,203,220,3,3
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 2 Hz",6,400,5200,2809,2811,312,320,30,30
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 2 Hz",9,400,5200,3861,3863,366,371,112,113
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 2 Hz",12,400,5200,4496,4496,392,392,194,194
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 2 Hz",15,400,5200,4913,4913,398,398,295,295
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 2 Hz",18,400,5200,5087,5088,399,399,345,346
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 2 Hz",21,400,5200,5155,5155,400,400,380,380
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 2 Hz",24,400,5200,5196,5197,400,400,397,398
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 2 Hz",27,400,5200,5198,5198,400,400,399,399
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 2 Hz",30,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 20 Hz",3,400,5200,144,144,44,67,0,0
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 20 Hz",6,400,5200,1739,1740,178,224,0,0
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 20 Hz",9,400,5200,3970,3972,334,347,59,64
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 20 Hz",12,400,5200,5014,5014,386,388,301,303
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 20 Hz",15,400,5200,5152,5152,398,399,376,377
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 20 Hz",18,400,5200,5186,5186,398,398,391,391
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 20 Hz",21,400,5200,5195,5195,400,400,398,398
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 20 Hz",24,400,5200,5198,5198,400,400,399,399
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 20 Hz",27,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,1,"fading, 20 Hz",30,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,2,no fading,1,400,5200,59,983,0,87,0,0
+"128 bits, spread over 4 (rate 0.39)",160,2,no fading,2,400,5200,1596,4314,37,327,0,138
+"128 bits, spread over 4 (rate 0.39)",160,2,no fading,3,400,5200,4696,5135,285,392,115,367
+"128 bits, spread over 4 (rate 0.39)",160,2,no fading,4,400,5200,5188,5200,399,400,387,400
+"128 bits, spread over 4 (rate 0.39)",160,2,no fading,5,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,2,no fading,6,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,2,no fading,7,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,2,no fading,8,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 2 Hz",3,400,5200,2729,3328,310,322,15,64
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 2 Hz",6,400,5200,4289,4696,383,386,146,248
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 2 Hz",9,400,5200,4850,5073,399,399,260,347
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 2 Hz",12,400,5200,5121,5184,400,400,362,391
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 2 Hz",15,400,5200,5175,5197,400,400,384,398
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 2 Hz",18,400,5200,5197,5200,400,400,397,400
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 2 Hz",21,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 2 Hz",24,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 2 Hz",27,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 2 Hz",30,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 20 Hz",3,400,5200,278,1556,74,162,0,1
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 20 Hz",6,400,5200,3008,4663,280,345,7,196
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 20 Hz",9,400,5200,4907,5161,389,396,226,379
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 20 Hz",12,400,5200,5187,5193,399,400,392,398
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 20 Hz",15,400,5200,5196,5197,400,400,399,399
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 20 Hz",18,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 20 Hz",21,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 20 Hz",24,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 20 Hz",27,400,5200,5200,5200,400,400,400,400
+"128 bits, spread over 4 (rate 0.39)",160,2,"fading, 20 Hz",30,400,5200,5200,5200,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,1,no fading,1,400,1600,29,29,0,50,0,0
+"112 bits, spread over 4 (rate 0.34)",40,1,no fading,2,400,1600,434,434,13,188,0,17
+"112 bits, spread over 4 (rate 0.34)",40,1,no fading,3,400,1600,1241,1241,191,325,126,224
+"112 bits, spread over 4 (rate 0.34)",40,1,no fading,4,400,1600,1496,1496,364,381,343,360
+"112 bits, spread over 4 (rate 0.34)",40,1,no fading,5,400,1600,1586,1586,399,399,395,395
+"112 bits, spread over 4 (rate 0.34)",40,1,no fading,6,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,1,no fading,7,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,1,no fading,8,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 2 Hz",3,400,1600,450,450,203,223,75,80
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 2 Hz",6,400,1600,889,889,307,315,182,185
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 2 Hz",9,400,1600,1227,1227,374,377,284,285
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 2 Hz",12,400,1600,1436,1436,392,392,339,339
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 2 Hz",15,400,1600,1511,1511,396,396,367,367
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 2 Hz",18,400,1600,1580,1580,397,397,392,392
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 2 Hz",21,400,1600,1578,1578,400,400,393,393
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 2 Hz",24,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 2 Hz",27,400,1600,1588,1588,399,399,397,397
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 2 Hz",30,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 20 Hz",3,400,1600,53,53,33,59,0,2
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 20 Hz",6,400,1600,609,609,186,227,55,64
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 20 Hz",9,400,1600,1277,1278,329,342,248,260
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 20 Hz",12,400,1600,1460,1460,369,371,335,337
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 20 Hz",15,400,1600,1559,1559,395,395,389,389
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 20 Hz",18,400,1600,1572,1572,398,398,393,393
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 20 Hz",21,400,1600,1589,1589,399,399,397,397
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 20 Hz",24,400,1600,1596,1596,400,400,399,399
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 20 Hz",27,400,1600,1596,1596,400,400,399,399
+"112 bits, spread over 4 (rate 0.34)",40,1,"fading, 20 Hz",30,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,2,no fading,1,400,1600,54,395,1,105,0,25
+"112 bits, spread over 4 (rate 0.34)",40,2,no fading,2,400,1600,776,1247,28,286,5,220
+"112 bits, spread over 4 (rate 0.34)",40,2,no fading,3,400,1600,1506,1567,307,387,270,383
+"112 bits, spread over 4 (rate 0.34)",40,2,no fading,4,400,1600,1599,1600,399,400,398,400
+"112 bits, spread over 4 (rate 0.34)",40,2,no fading,5,400,1600,1596,1596,400,400,399,399
+"112 bits, spread over 4 (rate 0.34)",40,2,no fading,6,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,2,no fading,7,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,2,no fading,8,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 2 Hz",3,400,1600,886,1002,301,324,174,211
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 2 Hz",6,400,1600,1302,1421,380,386,300,339
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 2 Hz",9,400,1600,1534,1564,398,398,375,388
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 2 Hz",12,400,1600,1583,1598,400,400,394,399
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 2 Hz",15,400,1600,1596,1598,400,400,399,399
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 2 Hz",18,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 2 Hz",21,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 2 Hz",24,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 2 Hz",27,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 2 Hz",30,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 20 Hz",3,400,1600,132,406,73,143,2,40
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 20 Hz",6,400,1600,932,1281,269,330,131,267
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 20 Hz",9,400,1600,1497,1544,389,393,354,379
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 20 Hz",12,400,1600,1586,1592,400,400,395,397
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 20 Hz",15,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 20 Hz",18,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 20 Hz",21,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 20 Hz",24,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 20 Hz",27,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",40,2,"fading, 20 Hz",30,400,1600,1600,1600,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,1,no fading,1,400,6000,161,161,1,38,0,0
+"112 bits, spread over 4 (rate 0.34)",160,1,no fading,2,400,6000,2371,2377,17,201,0,0
+"112 bits, spread over 4 (rate 0.34)",160,1,no fading,3,400,6000,5137,5138,181,308,56,99
+"112 bits, spread over 4 (rate 0.34)",160,1,no fading,4,400,6000,5893,5893,378,389,339,349
+"112 bits, spread over 4 (rate 0.34)",160,1,no fading,5,400,6000,5979,5979,400,400,393,393
+"112 bits, spread over 4 (rate 0.34)",160,1,no fading,6,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,1,no fading,7,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,1,no fading,8,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 2 Hz",3,400,6000,2242,2242,199,212,6,7
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 2 Hz",6,400,6000,3581,3581,325,333,29,30
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 2 Hz",9,400,6000,4818,4818,377,380,129,130
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 2 Hz",12,400,6000,5443,5443,393,393,225,225
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 2 Hz",15,400,6000,5786,5786,399,399,318,318
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 2 Hz",18,400,6000,5918,5918,400,400,360,360
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 2 Hz",21,400,6000,5978,5978,400,400,392,392
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 2 Hz",24,400,6000,5997,5997,400,400,399,399
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 2 Hz",27,400,6000,5997,5997,400,400,399,399
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 2 Hz",30,400,6000,5998,5998,400,400,399,399
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 20 Hz",3,400,6000,379,379,38,63,0,0
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 20 Hz",6,400,6000,2802,2805,175,223,3,3
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 20 Hz",9,400,6000,5273,5273,312,337,124,136
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 20 Hz",12,400,6000,5883,5883,391,391,330,330
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 20 Hz",15,400,6000,5959,5959,398,398,380,380
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 20 Hz",18,400,6000,5993,5993,400,400,397,397
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 20 Hz",21,400,6000,5992,5992,400,400,397,397
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 20 Hz",24,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 20 Hz",27,400,6000,5998,5998,400,400,399,399
+"112 bits, spread over 4 (rate 0.34)",160,1,"fading, 20 Hz",30,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,2,no fading,1,400,6000,308,2182,0,103,0,7
+"112 bits, spread over 4 (rate 0.34)",160,2,no fading,2,400,6000,3734,5517,32,325,0,225
+"112 bits, spread over 4 (rate 0.34)",160,2,no fading,3,400,6000,5867,5968,292,396,233,387
+"112 bits, spread over 4 (rate 0.34)",160,2,no fading,4,400,6000,5993,5995,400,400,397,399
+"112 bits, spread over 4 (rate 0.34)",160,2,no fading,5,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,2,no fading,6,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,2,no fading,7,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,2,no fading,8,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 2 Hz",3,400,6000,3404,3985,298,318,12,59
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 2 Hz",6,400,6000,5035,5437,381,385,134,232
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 2 Hz",9,400,6000,5735,5895,398,399,289,352
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 2 Hz",12,400,6000,5945,5993,400,400,368,395
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 2 Hz",15,400,6000,5993,5997,400,400,396,399
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 2 Hz",18,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 2 Hz",21,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 2 Hz",24,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 2 Hz",27,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 2 Hz",30,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 20 Hz",3,400,6000,781,2716,80,151,0,3
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 20 Hz",6,400,6000,4423,5642,278,344,24,236
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 20 Hz",9,400,6000,5910,5984,389,396,332,390
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 20 Hz",12,400,6000,5991,5996,399,399,393,397
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 20 Hz",15,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 20 Hz",18,400,6000,5998,5998,400,400,399,399
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 20 Hz",21,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 20 Hz",24,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 20 Hz",27,400,6000,6000,6000,400,400,400,400
+"112 bits, spread over 4 (rate 0.34)",160,2,"fading, 20 Hz",30,400,6000,6000,6000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,1,no fading,1,400,2000,87,87,0,33,0,0
+"96 bits, spread over 4 (rate 0.30)",40,1,no fading,2,400,2000,776,777,18,194,2,25
+"96 bits, spread over 4 (rate 0.30)",40,1,no fading,3,400,2000,1635,1635,193,321,138,237
+"96 bits, spread over 4 (rate 0.30)",40,1,no fading,4,400,2000,1918,1919,369,382,355,369
+"96 bits, spread over 4 (rate 0.30)",40,1,no fading,5,400,2000,1975,1975,396,396,394,394
+"96 bits, spread over 4 (rate 0.30)",40,1,no fading,6,400,2000,1988,1988,400,400,397,397
+"96 bits, spread over 4 (rate 0.30)",40,1,no fading,7,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,1,no fading,8,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 2 Hz",3,400,2000,721,721,203,221,69,71
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 2 Hz",6,400,2000,1186,1186,323,334,167,170
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 2 Hz",9,400,2000,1617,1617,373,376,279,280
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 2 Hz",12,400,2000,1858,1858,390,391,342,342
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 2 Hz",15,400,2000,1957,1957,398,399,374,375
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 2 Hz",18,400,2000,1968,1968,399,399,384,384
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 2 Hz",21,400,2000,1983,1983,399,399,394,394
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 2 Hz",24,400,2000,1997,1997,400,400,398,398
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 2 Hz",27,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 2 Hz",30,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 20 Hz",3,400,2000,117,117,42,74,2,2
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 20 Hz",6,400,2000,958,958,187,237,51,64
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 20 Hz",9,400,2000,1640,1641,329,343,230,239
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 20 Hz",12,400,2000,1933,1933,381,385,356,360
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 20 Hz",15,400,2000,1981,1981,395,396,391,392
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 20 Hz",18,400,2000,1984,1984,400,400,394,394
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 20 Hz",21,400,2000,1986,1986,399,399,396,396
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 20 Hz",24,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 20 Hz",27,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,1,"fading, 20 Hz",30,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,2,no fading,1,400,2000,168,590,0,86,0,28
+"96 bits, spread over 4 (rate 0.30)",40,2,no fading,2,400,2000,1250,1712,37,298,14,253
+"96 bits, spread over 4 (rate 0.30)",40,2,no fading,3,400,2000,1911,1949,280,388,255,380
+"96 bits, spread over 4 (rate 0.30)",40,2,no fading,4,400,2000,1995,1997,396,400,395,399
+"96 bits, spread over 4 (rate 0.30)",40,2,no fading,5,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,2,no fading,6,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,2,no fading,7,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,2,no fading,8,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 2 Hz",3,400,2000,1119,1328,301,315,142,196
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 2 Hz",6,400,2000,1711,1812,380,384,293,331
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 2 Hz",9,400,2000,1889,1932,396,397,359,374
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 2 Hz",12,400,2000,1990,2000,400,400,395,400
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 2 Hz",15,400,2000,1998,2000,400,400,399,400
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 2 Hz",18,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 2 Hz",21,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 2 Hz",24,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 2 Hz",27,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 2 Hz",30,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 20 Hz",3,400,2000,233,636,84,147,1,25
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 20 Hz",6,400,2000,1401,1755,284,347,139,285
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 20 Hz",9,400,2000,1921,1958,384,395,350,380
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 20 Hz",12,400,2000,1992,1994,399,400,396,398
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 20 Hz",15,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 20 Hz",18,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 20 Hz",21,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 20 Hz",24,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 20 Hz",27,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",40,2,"fading, 20 Hz",30,400,2000,2000,2000,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,1,no fading,1,400,7200,455,458,1,28,0,0
+"96 bits, spread over 4 (rate 0.30)",160,1,no fading,2,400,7200,3676,3680,14,187,0,0
+"96 bits, spread over 4 (rate 0.30)",160,1,no fading,3,400,7200,6412,6414,187,303,74,124
+"96 bits, spread over 4 (rate 0.30)",160,1,no fading,4,400,7200,7094,7094,377,387,349,359
+"96 bits, spread over 4 (rate 0.30)",160,1,no fading,5,400,7200,7191,7191,400,400,397,397
+"96 bits, spread over 4 (rate 0.30)",160,1,no fading,6,400,7200,7196,7196,400,400,398,398
+"96 bits, spread over 4 (rate 0.30)",160,1,no fading,7,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,1,no fading,8,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 2 Hz",3,400,7200,2620,2622,206,225,1,1
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 2 Hz",6,400,7200,4588,4589,330,335,27,27
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 2 Hz",9,400,7200,5735,5735,375,375,86,86
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 2 Hz",12,400,7200,6577,6577,391,394,208,208
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 2 Hz",15,400,7200,6993,6993,395,395,315,315
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 2 Hz",18,400,7200,7117,7117,400,400,364,364
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 2 Hz",21,400,7200,7175,7175,399,399,390,390
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 2 Hz",24,400,7200,7196,7196,400,400,397,397
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 2 Hz",27,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 2 Hz",30,400,7200,7196,7196,400,400,399,399
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 20 Hz",3,400,7200,630,632,57,80,0,0
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 20 Hz",6,400,7200,4002,4003,196,243,3,4
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 20 Hz",9,400,7200,6446,6449,333,353,116,127
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 20 Hz",12,400,7200,7063,7063,384,384,333,333
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 20 Hz",15,400,7200,7166,7166,398,398,385,385
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 20 Hz",18,400,7200,7192,7192,398,398,396,396
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 20 Hz",21,400,7200,7190,7190,400,400,398,398
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 20 Hz",24,400,7200,7198,7198,400,400,399,399
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 20 Hz",27,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,1,"fading, 20 Hz",30,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,2,no fading,1,400,7200,864,3208,0,96,0,5
+"96 bits, spread over 4 (rate 0.30)",160,2,no fading,2,400,7200,5388,6793,37,327,0,248
+"96 bits, spread over 4 (rate 0.30)",160,2,no fading,3,400,7200,7121,7173,293,395,270,390
+"96 bits, spread over 4 (rate 0.30)",160,2,no fading,4,400,7200,7200,7200,397,399,397,399
+"96 bits, spread over 4 (rate 0.30)",160,2,no fading,5,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,2,no fading,6,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,2,no fading,7,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,2,no fading,8,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 2 Hz",3,400,7200,4319,5010,315,339,10,51
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 2 Hz",6,400,7200,6234,6644,374,377,121,238
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 2 Hz",9,400,7200,6945,7087,397,399,295,358
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 2 Hz",12,400,7200,7166,7188,400,400,381,394
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 2 Hz",15,400,7200,7191,7200,400,400,394,400
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 2 Hz",18,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 2 Hz",21,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 2 Hz",24,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 2 Hz",27,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 2 Hz",30,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 20 Hz",3,400,7200,1372,3797,95,164,0,1
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 20 Hz",6,400,7200,5829,6926,289,353,45,263
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 20 Hz",9,400,7200,7097,7166,386,393,331,375
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 20 Hz",12,400,7200,7190,7196,400,400,393,398
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 20 Hz",15,400,7200,7195,7195,400,400,399,399
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 20 Hz",18,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 20 Hz",21,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 20 Hz",24,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 20 Hz",27,400,7200,7200,7200,400,400,400,400
+"96 bits, spread over 4 (rate 0.30)",160,2,"fading, 20 Hz",30,400,7200,7200,7200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,1,no fading,1,400,2400,197,197,0,27,0,0
+"80 bits, spread over 4 (rate 0.25)",40,1,no fading,2,400,2400,1239,1239,17,180,1,30
+"80 bits, spread over 4 (rate 0.25)",40,1,no fading,3,400,2400,1993,1993,186,308,139,242
+"80 bits, spread over 4 (rate 0.25)",40,1,no fading,4,400,2400,2347,2347,380,388,369,377
+"80 bits, spread over 4 (rate 0.25)",40,1,no fading,5,400,2400,2377,2377,398,398,393,393
+"80 bits, spread over 4 (rate 0.25)",40,1,no fading,6,400,2400,2396,2396,400,400,399,399
+"80 bits, spread over 4 (rate 0.25)",40,1,no fading,7,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,1,no fading,8,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 2 Hz",3,400,2400,980,981,200,216,63,65
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 2 Hz",6,400,2400,1552,1552,302,311,145,148
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 2 Hz",9,400,2400,1941,1941,369,371,247,247
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 2 Hz",12,400,2400,2259,2259,394,394,338,338
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 2 Hz",15,400,2400,2324,2324,396,396,370,370
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 2 Hz",18,400,2400,2382,2382,400,400,390,390
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 2 Hz",21,400,2400,2394,2394,400,400,398,398
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 2 Hz",24,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 2 Hz",27,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 2 Hz",30,400,2400,2394,2394,400,400,399,399
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 20 Hz",3,400,2400,252,252,48,75,1,1
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 20 Hz",6,400,2400,1288,1289,203,239,55,66
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 20 Hz",9,400,2400,2082,2082,312,332,241,255
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 20 Hz",12,400,2400,2292,2292,378,380,344,345
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 20 Hz",15,400,2400,2361,2361,397,399,382,384
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 20 Hz",18,400,2400,2383,2383,398,398,395,395
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 20 Hz",21,400,2400,2394,2394,400,400,397,397
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 20 Hz",24,400,2400,2394,2394,400,400,398,398
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 20 Hz",27,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,1,"fading, 20 Hz",30,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,2,no fading,1,400,2400,507,1051,1,102,0,31
+"80 bits, spread over 4 (rate 0.25)",40,2,no fading,2,400,2400,1747,2103,43,308,17,262
+"80 bits, spread over 4 (rate 0.25)",40,2,no fading,3,400,2400,2365,2385,283,388,277,385
+"80 bits, spread over 4 (rate 0.25)",40,2,no fading,4,400,2400,2394,2394,400,400,399,399
+"80 bits, spread over 4 (rate 0.25)",40,2,no fading,5,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,2,no fading,6,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,2,no fading,7,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,2,no fading,8,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 2 Hz",3,400,2400,1435,1629,302,322,128,178
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 2 Hz",6,400,2400,2064,2207,373,377,273,325
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 2 Hz",9,400,2400,2333,2369,399,399,365,385
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 2 Hz",12,400,2400,2397,2398,399,400,397,399
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 2 Hz",15,400,2400,2397,2399,400,400,397,399
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 2 Hz",18,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 2 Hz",21,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 2 Hz",24,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 2 Hz",27,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 2 Hz",30,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 20 Hz",3,400,2400,552,1115,68,141,0,39
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 20 Hz",6,400,2400,1883,2204,290,351,136,282
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 20 Hz",9,400,2400,2366,2386,388,397,369,391
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 20 Hz",12,400,2400,2398,2398,399,400,398,399
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 20 Hz",15,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 20 Hz",18,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 20 Hz",21,400,2400,2398,2398,400,400,399,399
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 20 Hz",24,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 20 Hz",27,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",40,2,"fading, 20 Hz",30,400,2400,2400,2400,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,1,no fading,1,400,9200,1385,1386,0,34,0,0
+"80 bits, spread over 4 (rate 0.25)",160,1,no fading,2,400,9200,5787,5790,26,170,0,1
+"80 bits, spread over 4 (rate 0.25)",160,1,no fading,3,400,9200,8550,8550,198,321,100,168
+"80 bits, spread over 4 (rate 0.25)",160,1,no fading,4,400,9200,9117,9117,373,388,348,361
+"80 bits, spread over 4 (rate 0.25)",160,1,no fading,5,400,9200,9184,9184,400,400,394,394
+"80 bits, spread over 4 (rate 0.25)",160,1,no fading,6,400,9200,9194,9194,400,400,397,397
+"80 bits, spread over 4 (rate 0.25)",160,1,no fading,7,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,1,no fading,8,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 2 Hz",3,400,9200,3631,3634,219,233,1,1
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 2 Hz",6,400,9200,6028,6028,326,334,15,15
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 2 Hz",9,400,9200,7754,7754,368,372,94,96
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 2 Hz",12,400,9200,8537,8537,394,394,201,201
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 2 Hz",15,400,9200,8986,8986,397,397,311,311
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 2 Hz",18,400,9200,9143,9143,398,398,372,372
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 2 Hz",21,400,9200,9190,9190,400,400,394,394
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 2 Hz",24,400,9200,9195,9195,400,400,398,398
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 2 Hz",27,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 2 Hz",30,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 20 Hz",3,400,9200,1572,1574,57,80,0,0
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 20 Hz",6,400,9200,6160,6161,167,217,0,0
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 20 Hz",9,400,9200,8553,8555,333,350,135,143
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 20 Hz",12,400,9200,9089,9089,387,390,333,336
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 20 Hz",15,400,9200,9180,9180,397,398,389,390
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 20 Hz",18,400,9200,9184,9184,399,399,393,393
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 20 Hz",21,400,9200,9191,9191,400,400,397,397
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 20 Hz",24,400,9200,9196,9196,400,400,399,399
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 20 Hz",27,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,1,"fading, 20 Hz",30,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,2,no fading,1,400,9200,2473,5214,0,102,0,9
+"80 bits, spread over 4 (rate 0.25)",160,2,no fading,2,400,9200,7851,8780,49,331,5,261
+"80 bits, spread over 4 (rate 0.25)",160,2,no fading,3,400,9200,9140,9175,296,389,275,383
+"80 bits, spread over 4 (rate 0.25)",160,2,no fading,4,400,9200,9199,9200,399,400,398,400
+"80 bits, spread over 4 (rate 0.25)",160,2,no fading,5,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,2,no fading,6,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,2,no fading,7,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,2,no fading,8,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 2 Hz",3,400,9200,5918,6566,315,331,10,28
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 2 Hz",6,400,9200,8078,8482,385,389,111,217
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 2 Hz",9,400,9200,8948,9099,400,400,284,358
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 2 Hz",12,400,9200,9164,9192,400,400,376,395
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 2 Hz",15,400,9200,9196,9197,400,400,398,399
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 2 Hz",18,400,9200,9199,9200,400,400,399,400
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 2 Hz",21,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 2 Hz",24,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 2 Hz",27,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 2 Hz",30,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 20 Hz",3,400,9200,2815,5675,82,150,0,1
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 20 Hz",6,400,9200,8132,8962,276,353,46,272
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 20 Hz",9,400,9200,9144,9188,389,396,357,389
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 20 Hz",12,400,9200,9197,9198,400,400,398,399
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 20 Hz",15,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 20 Hz",18,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 20 Hz",21,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 20 Hz",24,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 20 Hz",27,400,9200,9200,9200,400,400,400,400
+"80 bits, spread over 4 (rate 0.25)",160,2,"fading, 20 Hz",30,400,9200,9200,9200,400,400,400,400
+"80 bits, not spread (rate 0.25)",40,1,no fading,1,400,2400,322,322,0,44,0,0
+"80 bits, not spread (rate 0.25)",40,1,no fading,2,400,2400,1146,1146,18,175,1,18
+"80 bits, not spread (rate 0.25)",40,1,no fading,3,400,2400,2018,2018,196,321,121,208
+"80 bits, not spread (rate 0.25)",40,1,no fading,4,400,2400,2325,2325,388,394,349,354
+"80 bits, not spread (rate 0.25)",40,1,no fading,5,400,2400,2369,2369,398,398,385,385
+"80 bits, not spread (rate 0.25)",40,1,no fading,6,400,2400,2400,2400,400,400,400,400
+"80 bits, not spread (rate 0.25)",40,1,no fading,7,400,2400,2398,2398,400,400,399,399
+"80 bits, not spread (rate 0.25)",40,1,no fading,8,400,2400,2400,2400,400,400,400,400
+"80 bits, not spread (rate 0.25)",40,1,"fading, 2 Hz",3,400,2400,892,892,175,190,19,22
+"80 bits, not spread (rate 0.25)",40,1,"fading, 2 Hz",6,400,2400,1464,1464,303,313,87,90
+"80 bits, not spread (rate 0.25)",40,1,"fading, 2 Hz",9,400,2400,1898,1898,369,371,169,170
+"80 bits, not spread (rate 0.25)",40,1,"fading, 2 Hz",12,400,2400,2121,2121,389,391,237,238
+"80 bits, not spread (rate 0.25)",40,1,"fading, 2 Hz",15,400,2400,2245,2245,399,399,297,297
+"80 bits, not spread (rate 0.25)",40,1,"fading, 2 Hz",18,400,2400,2336,2336,400,400,348,348
+"80 bits, not spread (rate 0.25)",40,1,"fading, 2 Hz",21,400,2400,2366,2366,400,400,368,368
+"80 bits, not spread (rate 0.25)",40,1,"fading, 2 Hz",24,400,2400,2384,2384,399,399,391,391
+"80 bits, not spread (rate 0.25)",40,1,"fading, 2 Hz",27,400,2400,2395,2395,400,400,395,395
+"80 bits, not spread (rate 0.25)",40,1,"fading, 2 Hz",30,400,2400,2398,2398,399,399,399,399
+"80 bits, not spread (rate 0.25)",40,1,"fading, 20 Hz",3,400,2400,434,434,43,68,0,0
+"80 bits, not spread (rate 0.25)",40,1,"fading, 20 Hz",6,400,2400,1315,1315,185,232,7,15
+"80 bits, not spread (rate 0.25)",40,1,"fading, 20 Hz",9,400,2400,1884,1884,325,336,126,130
+"80 bits, not spread (rate 0.25)",40,1,"fading, 20 Hz",12,400,2400,2233,2233,384,386,284,286
+"80 bits, not spread (rate 0.25)",40,1,"fading, 20 Hz",15,400,2400,2318,2318,396,397,336,337
+"80 bits, not spread (rate 0.25)",40,1,"fading, 20 Hz",18,400,2400,2375,2375,400,400,383,383
+"80 bits, not spread (rate 0.25)",40,1,"fading, 20 Hz",21,400,2400,2392,2392,400,400,395,395
+"80 bits, not spread (rate 0.25)",40,1,"fading, 20 Hz",24,400,2400,2392,2392,400,400,394,394
+"80 bits, not spread (rate 0.25)",40,1,"fading, 20 Hz",27,400,2400,2400,2400,400,400,400,400
+"80 bits, not spread (rate 0.25)",40,1,"fading, 20 Hz",30,400,2400,2397,2397,400,400,399,399
+"80 bits, not spread (rate 0.25)",40,2,no fading,1,400,2400,580,1032,1,97,0,22
+"80 bits, not spread (rate 0.25)",40,2,no fading,2,400,2400,1782,2048,41,288,15,211
+"80 bits, not spread (rate 0.25)",40,2,no fading,3,400,2400,2333,2350,284,386,257,363
+"80 bits, not spread (rate 0.25)",40,2,no fading,4,400,2400,2393,2394,396,400,391,396
+"80 bits, not spread (rate 0.25)",40,2,no fading,5,400,2400,2400,2400,400,400,400,400
+"80 bits, not spread (rate 0.25)",40,2,no fading,6,400,2400,2400,2400,400,400,400,400
+"80 bits, not spread (rate 0.25)",40,2,no fading,7,400,2400,2400,2400,400,400,400,400
+"80 bits, not spread (rate 0.25)",40,2,no fading,8,400,2400,2400,2400,400,400,400,400
+"80 bits, not spread (rate 0.25)",40,2,"fading, 2 Hz",3,400,2400,1522,1587,291,313,104,126
+"80 bits, not spread (rate 0.25)",40,2,"fading, 2 Hz",6,400,2400,2041,2085,378,384,219,235
+"80 bits, not spread (rate 0.25)",40,2,"fading, 2 Hz",9,400,2400,2291,2308,397,399,325,337
+"80 bits, not spread (rate 0.25)",40,2,"fading, 2 Hz",12,400,2400,2364,2371,400,400,369,375
+"80 bits, not spread (rate 0.25)",40,2,"fading, 2 Hz",15,400,2400,2393,2396,400,400,393,396
+"80 bits, not spread (rate 0.25)",40,2,"fading, 2 Hz",18,400,2400,2396,2398,400,400,396,398
+"80 bits, not spread (rate 0.25)",40,2,"fading, 2 Hz",21,400,2400,2399,2399,400,400,399,399
+"80 bits, not spread (rate 0.25)",40,2,"fading, 2 Hz",24,400,2400,2400,2400,400,400,400,400
+"80 bits, not spread (rate 0.25)",40,2,"fading, 2 Hz",27,400,2400,2400,2400,400,400,400,400
+"80 bits, not spread (rate 0.25)",40,2,"fading, 2 Hz",30,400,2400,2400,2400,400,400,400,400
+"80 bits, not spread (rate 0.25)",40,2,"fading, 20 Hz",3,400,2400,848,1109,68,132,0,10
+"80 bits, not spread (rate 0.25)",40,2,"fading, 20 Hz",6,400,2400,1838,2005,285,347,85,158
+"80 bits, not spread (rate 0.25)",40,2,"fading, 20 Hz",9,400,2400,2285,2320,393,398,310,345
+"80 bits, not spread (rate 0.25)",40,2,"fading, 20 Hz",12,400,2400,2376,2382,400,400,378,384
+"80 bits, not spread (rate 0.25)",40,2,"fading, 20 Hz",15,400,2400,2394,2395,400,400,394,395
+"80 bits, not spread (rate 0.25)",40,2,"fading, 20 Hz",18,400,2400,2400,2400,400,400,400,400
+"80 bits, not spread (rate 0.25)",40,2,"fading, 20 Hz",21,400,2400,2400,2400,400,400,400,400
+"80 bits, not spread (rate 0.25)",40,2,"fading, 20 Hz",24,400,2400,2400,2400,400,400,400,400
+"80 bits, not spread (rate 0.25)",40,2,"fading, 20 Hz",27,400,2400,2400,2400,400,400,400,400
+"80 bits, not spread (rate 0.25)",40,2,"fading, 20 Hz",30,400,2400,2400,2400,400,400,400,400
+"80 bits, not spread (rate 0.25)",160,1,no fading,1,400,9200,1675,1677,1,31,0,0
+"80 bits, not spread (rate 0.25)",160,1,no fading,2,400,9200,5901,5907,20,181,0,0
+"80 bits, not spread (rate 0.25)",160,1,no fading,3,400,9200,8451,8451,187,317,39,80
+"80 bits, not spread (rate 0.25)",160,1,no fading,4,400,9200,9069,9069,370,386,303,317
+"80 bits, not spread (rate 0.25)",160,1,no fading,5,400,9200,9169,9169,398,398,386,386
+"80 bits, not spread (rate 0.25)",160,1,no fading,6,400,9200,9195,9195,400,400,397,397
+"80 bits, not spread (rate 0.25)",160,1,no fading,7,400,9200,9198,9198,400,400,399,399
+"80 bits, not spread (rate 0.25)",160,1,no fading,8,400,9200,9200,9200,400,400,400,400
+"80 bits, not spread (rate 0.25)",160,1,"fading, 2 Hz",3,400,9200,3822,3822,218,233,0,0
+"80 bits, not spread (rate 0.25)",160,1,"fading, 2 Hz",6,400,9200,5963,5963,313,316,3,3
+"80 bits, not spread (rate 0.25)",160,1,"fading, 2 Hz",9,400,9200,7496,7497,369,373,23,23
+"80 bits, not spread (rate 0.25)",160,1,"fading, 2 Hz",12,400,9200,8352,8352,392,392,83,83
+"80 bits, not spread (rate 0.25)",160,1,"fading, 2 Hz",15,400,9200,8748,8748,399,399,169,169
+"80 bits, not spread (rate 0.25)",160,1,"fading, 2 Hz",18,400,9200,8950,8950,400,400,242,242
+"80 bits, not spread (rate 0.25)",160,1,"fading, 2 Hz",21,400,9200,9075,9075,400,400,306,306
+"80 bits, not spread (rate 0.25)",160,1,"fading, 2 Hz",24,400,9200,9158,9158,400,400,362,362
+"80 bits, not spread (rate 0.25)",160,1,"fading, 2 Hz",27,400,9200,9179,9179,400,400,381,381
+"80 bits, not spread (rate 0.25)",160,1,"fading, 2 Hz",30,400,9200,9195,9195,400,400,397,397
+"80 bits, not spread (rate 0.25)",160,1,"fading, 20 Hz",3,400,9200,2540,2542,44,69,0,0
+"80 bits, not spread (rate 0.25)",160,1,"fading, 20 Hz",6,400,9200,5833,5836,198,242,0,0
+"80 bits, not spread (rate 0.25)",160,1,"fading, 20 Hz",9,400,9200,7837,7837,328,343,7,7
+"80 bits, not spread (rate 0.25)",160,1,"fading, 20 Hz",12,400,9200,8740,8740,383,388,137,138
+"80 bits, not spread (rate 0.25)",160,1,"fading, 20 Hz",15,400,9200,9042,9042,396,396,289,289
+"80 bits, not spread (rate 0.25)",160,1,"fading, 20 Hz",18,400,9200,9145,9146,399,399,358,359
+"80 bits, not spread (rate 0.25)",160,1,"fading, 20 Hz",21,400,9200,9180,9180,398,398,385,385
+"80 bits, not spread (rate 0.25)",160,1,"fading, 20 Hz",24,400,9200,9195,9195,400,400,396,396
+"80 bits, not spread (rate 0.25)",160,1,"fading, 20 Hz",27,400,9200,9198,9198,400,400,398,398
+"80 bits, not spread (rate 0.25)",160,1,"fading, 20 Hz",30,400,9200,9200,9200,400,400,400,400
+"80 bits, not spread (rate 0.25)",160,2,no fading,1,400,9200,3172,5617,1,102,0,4
+"80 bits, not spread (rate 0.25)",160,2,no fading,2,400,9200,7837,8704,32,324,4,194
+"80 bits, not spread (rate 0.25)",160,2,no fading,3,400,9200,9111,9155,293,391,250,366
+"80 bits, not spread (rate 0.25)",160,2,no fading,4,400,9200,9199,9199,400,400,399,399
+"80 bits, not spread (rate 0.25)",160,2,no fading,5,400,9200,9200,9200,400,400,400,400
+"80 bits, not spread (rate 0.25)",160,2,no fading,6,400,9200,9200,9200,400,400,400,400
+"80 bits, not spread (rate 0.25)",160,2,no fading,7,400,9200,9200,9200,400,400,400,400
+"80 bits, not spread (rate 0.25)",160,2,no fading,8,400,9200,9200,9200,400,400,400,400
+"80 bits, not spread (rate 0.25)",160,2,"fading, 2 Hz",3,400,9200,6008,6358,315,326,2,12
+"80 bits, not spread (rate 0.25)",160,2,"fading, 2 Hz",6,400,9200,8019,8181,384,389,76,101
+"80 bits, not spread (rate 0.25)",160,2,"fading, 2 Hz",9,400,9200,8874,8945,396,398,233,262
+"80 bits, not spread (rate 0.25)",160,2,"fading, 2 Hz",12,400,9200,9097,9122,400,400,329,344
+"80 bits, not spread (rate 0.25)",160,2,"fading, 2 Hz",15,400,9200,9178,9187,400,400,380,388
+"80 bits, not spread (rate 0.25)",160,2,"fading, 2 Hz",18,400,9200,9194,9196,400,400,394,396
+"80 bits, not spread (rate 0.25)",160,2,"fading, 2 Hz",21,400,9200,9199,9200,400,400,399,400
+"80 bits, not spread (rate 0.25)",160,2,"fading, 2 Hz",24,400,9200,9200,9200,400,400,400,400
+"80 bits, not spread (rate 0.25)",160,2,"fading, 2 Hz",27,400,9200,9200,9200,400,400,400,400
+"80 bits, not spread (rate 0.25)",160,2,"fading, 2 Hz",30,400,9200,9200,9200,400,400,400,400
+"80 bits, not spread (rate 0.25)",160,2,"fading, 20 Hz",3,400,9200,4261,5497,88,152,0,0
+"80 bits, not spread (rate 0.25)",160,2,"fading, 20 Hz",6,400,9200,7918,8504,287,340,18,85
+"80 bits, not spread (rate 0.25)",160,2,"fading, 20 Hz",9,400,9200,8963,9091,390,396,232,316
+"80 bits, not spread (rate 0.25)",160,2,"fading, 20 Hz",12,400,9200,9174,9185,399,400,379,389
+"80 bits, not spread (rate 0.25)",160,2,"fading, 20 Hz",15,400,9200,9197,9198,400,400,397,398
+"80 bits, not spread (rate 0.25)",160,2,"fading, 20 Hz",18,400,9200,9199,9200,400,400,399,400
+"80 bits, not spread (rate 0.25)",160,2,"fading, 20 Hz",21,400,9200,9200,9200,400,400,400,400
+"80 bits, not spread (rate 0.25)",160,2,"fading, 20 Hz",24,400,9200,9200,9200,400,400,400,400
+"80 bits, not spread (rate 0.25)",160,2,"fading, 20 Hz",27,400,9200,9200,9200,400,400,400,400
+"80 bits, not spread (rate 0.25)",160,2,"fading, 20 Hz",30,400,9200,9200,9200,400,400,400,400
